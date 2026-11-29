@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>아이스 라떼 비율 — 샷 양과 얼음 양, 싱거워지는 이유와 해결법 | 바리스타 스페셜티</title>
+  <meta name="description" content="아이스 라떼 만드는 법을 정리했습니다. 에스프레소 샷과 우유, 얼음 비율의 예시, 잔에 넣는 순서, 얼음이 녹아 싱거워지는 문제를 줄이는 방법과 자주 하는 실수를 담았습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-11-29">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="아이스 라떼 비율 — 샷 양과 얼음 양, 싱거워지는 이유와 해결법 | 바리스타 스페셜티">
+<meta property="og:description" content="아이스 라떼 만드는 법을 정리했습니다. 에스프레소 샷과 우유, 얼음 비율의 예시, 잔에 넣는 순서, 얼음이 녹아 싱거워지는 문제를 줄이는 방법과 자주 하는 실수를 담았습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-11-29">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-11-29T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-11-29T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-11-29#page", "url": "https://coffee.ephseed.com/coffee-article-2026-11-29", "headline": "아이스 라떼 비율 — 샷 양과 얼음 양, 싱거워지는 이유와 해결법 | 바리스타 스페셜티", "description": "아이스 라떼 만드는 법을 정리했습니다. 에스프레소 샷과 우유, 얼음 비율의 예시, 잔에 넣는 순서, 얼음이 녹아 싱거워지는 문제를 줄이는 방법과 자주 하는 실수를 담았습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">☕ 에스프레소 음료</span><span class="badge">아이스 라떼</span><span class="badge">홈카페</span></div>
+    <h1>아이스 라떼 비율<br/>— 샷 양과 얼음 양, 싱거워지는 이유와 해결법</h1>
+    <p class="subtitle"><strong>핵심은 얼음 양과 샷의 진하기입니다.</strong> 차가운 우유와 얼음 위에 진한 에스프레소를 부어 만들며, 얼음이 녹는 만큼 맛이 연해지므로 샷을 조금 진하게 잡는 것이 출발점입니다.</p>
+    <div class="meta-row">
+      <span>📅 2026년 11월 29일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 6분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+
+    <div class="hook">
+      <p>아이스 라떼는 재료가 단순해서 비율과 순서가 맛을 거의 결정합니다. <strong>우유가 너무 많으면 커피 맛이 묻히고, 얼음이 많이 녹으면 금방 싱거워집니다.</strong> 아래 수치는 매장과 레시피마다 다르므로 출발점으로 삼아 취향에 맞게 조절하시기 바랍니다.</p>
+    </div>
+    <div class="summary-box">
+      <h3>이 글에서 확인할 수 있는 것</h3>
+      <ul>
+        <li>샷·우유·얼음 비율의 예시</li>
+        <li>잔에 재료를 넣는 순서와 이유</li>
+        <li>얼음 때문에 싱거워지는 것을 줄이는 방법</li>
+        <li>핫 라떼와 달라지는 점</li>
+        <li>자주 하는 실수와 조절법</li>
+      </ul>
+    </div>
+    <div class="data-highlight">
+      <div class="data-card"><span class="num">1~2샷</span><span class="label">에스프레소 양(잔 크기별 예시)</span></div>
+      <div class="data-card"><span class="num">120~200ml</span><span class="label">차가운 우유 양(예시)</span></div>
+      <div class="data-card"><span class="num">잔의 절반</span><span class="label">얼음 양의 흔한 기준</span></div>
+      <div class="data-card"><span class="num">우유 스팀 불필요</span><span class="label">찬 우유를 그대로 사용</span></div>
+    </div>
+
+    <h2 class="section-title">1. 아이스 라떼의 기본 구성</h2>
+    <p>아이스 라떼는 에스프레소, 차가운 우유, 얼음 세 가지로 만듭니다. 핫 라떼처럼 우유를 스팀하지 않고 냉장 우유를 그대로 붓기 때문에 거품 질감은 거의 없고, 우유의 고소함과 커피의 쓴맛이 비교적 단순하게 드러납니다.</p>
+    <p>그래서 에스프레소의 품질이 그대로 맛에 반영됩니다. 신맛이 강한 샷은 차가운 우유와 만나면 더 도드라질 수 있으므로, 우유와 잘 어울리는 중배전 이상의 원두를 쓰는 매장이 많습니다. 다만 원두 선택은 취향의 영역입니다.</p>
+
+    <h2 class="section-title">2. 샷·우유·얼음 비율 예시</h2>
+    <p>공식적으로 정해진 단일 기준은 없고, 잔 크기와 매장 레시피에 따라 달라집니다. 아래는 흔히 쓰이는 범위를 정리한 예시입니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>잔 크기</th><th>에스프레소</th><th>우유</th><th>얼음</th></tr></thead>
+      <tbody>
+        <tr><td>작은 잔(약 270~350ml)</td><td class="em">1샷(약 30ml)</td><td>약 120~150ml</td><td>잔의 약 절반</td></tr>
+        <tr><td>중간 잔(약 350~470ml)</td><td class="em">2샷(약 60ml)</td><td>약 150~200ml</td><td>잔의 약 절반</td></tr>
+        <tr><td>큰 잔(약 470ml 이상)</td><td class="em">2샷 이상</td><td>약 200ml 이상</td><td>잔의 약 절반</td></tr>
+      </tbody>
+    </table>
+    <p>샷 한 잔당 우유를 4~6배 정도로 잡으면 우유 맛이 강한 부드러운 라떼가, 3배 안팎이면 커피 맛이 또렷한 라떼가 됩니다. 처음에는 중간 값으로 만든 뒤 한 번에 한 가지만 바꿔 가며 맛을 비교하는 것이 좋습니다.</p>
+
+    <h2 class="section-title">3. 재료를 넣는 순서</h2>
+    <p>가장 널리 쓰이는 순서는 <strong>얼음 → 우유 → 에스프레소</strong>입니다. 뜨거운 샷이 마지막에 들어가므로 우유 위로 커피가 번지는 층이 보기 좋게 만들어지고, 샷이 얼음과 직접 오래 닿는 시간이 줄어듭니다.</p>
+    <div class="tip-box">
+      <div class="tip-title">기본 순서</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>잔에 얼음을 채웁니다.</strong> 잔의 절반 안팎이 기준이며, 얼음이 적으면 쉽게 녹아 맛이 흐려집니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>차가운 우유를 붓습니다.</strong> 시럽을 쓴다면 우유를 붓기 전이나 샷에 먼저 섞어 둡니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>에스프레소를 천천히 붓습니다.</strong> 추출 직후 바로 부어야 향이 살아 있고, 숟가락 뒷면에 대고 부으면 층이 더 또렷해집니다.</div></div>
+    </div>
+    <p>샷을 먼저 잔에 받고 얼음, 우유 순으로 넣는 방식도 쓰입니다. 이 경우 샷이 얼음에 닿아 빨리 식으니 시럽을 쓰는 음료에는 편하지만, 얼음이 더 빨리 녹는 편이라 마시는 시간이 길다면 첫 번째 방식이 유리합니다.</p>
+
+    <h2 class="section-title">4. 싱거워지는 것을 줄이는 방법</h2>
+    <p>아이스 음료의 가장 큰 불만은 마시는 동안 맛이 연해지는 것입니다. 원인은 얼음이 녹으면서 물이 섞이는 것인데, 아래처럼 줄일 수 있습니다.</p>
+    <ul style="margin:0 0 18px 22px;font-size:15.5px;color:#3a2218">
+      <li>얼음을 충분히 채워 서로 붙은 얼음끼리 천천히 녹게 합니다.</li>
+      <li>큰 얼음이나 단단하게 얼린 얼음을 쓰면 녹는 속도가 느려집니다.</li>
+      <li>에스프레소를 평소보다 조금 진하게(리스트레또에 가깝게) 추출합니다.</li>
+      <li>우유와 샷을 미리 충분히 차갑게 해 둡니다.</li>
+    </ul>
+    <div class="note-box"><div class="note-label">참고</div>뜨거운 샷을 얼음 위에 바로 부으면 얼음 일부가 녹습니다. 이 양을 감안해 우유를 조금 줄이거나 샷을 진하게 잡으면 마지막 맛이 크게 달라지지 않습니다.</div>
+
+    <h2 class="section-title">5. 핫 라떼와 달라지는 점</h2>
+    <table class="compare-table">
+      <thead><tr><th>항목</th><th>핫 라떼</th><th>아이스 라떼</th></tr></thead>
+      <tbody>
+        <tr><td>우유 처리</td><td>스팀으로 데움</td><td>냉장 우유를 그대로 사용</td></tr>
+        <tr><td>질감</td><td>미세거품이 있는 부드러움</td><td>거품이 거의 없고 가벼움</td></tr>
+        <tr><td>맛 체감</td><td>단맛이 잘 느껴짐</td><td>차가워서 단맛이 덜 느껴질 수 있음</td></tr>
+        <tr><td>시럽</td><td>쉽게 섞임</td><td>찬 음료에는 샷에 먼저 녹이는 편이 좋음</td></tr>
+      </tbody>
+    </table>
+    <p>차가울수록 단맛이 덜 느껴지는 경향이 있어, 같은 양의 시럽이라도 아이스에서는 약하게 느껴질 수 있습니다. 시럽은 에스프레소가 뜨거울 때 넣어 녹이면 가라앉지 않고 고르게 섞입니다.</p>
+
+    <h2 class="section-title">6. 자주 하는 실수</h2>
+    <table class="compare-table">
+      <thead><tr><th>증상</th><th>원인</th><th>조절</th></tr></thead>
+      <tbody>
+        <tr><td>금방 싱거워짐</td><td>얼음이 적거나 샷이 연함</td><td>얼음을 늘리고 샷을 진하게</td></tr>
+        <tr><td>커피 맛이 안 느껴짐</td><td>우유 비율이 높음</td><td>우유를 줄이거나 샷 추가</td></tr>
+        <tr><td>시럽이 바닥에 가라앉음</td><td>찬 우유에 직접 넣음</td><td>뜨거운 샷에 먼저 녹이기</td></tr>
+        <tr><td>맛이 쓰고 텁텁함</td><td>과다 추출된 샷</td><td>분쇄도와 추출 시간 점검</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 에스프레소 머신이 없어도 만들 수 있나요?</strong><br/>모카포트나 에어로프레스로 진하게 내린 커피로 대신할 수 있습니다. 다만 에스프레소보다 묽을 수 있어 얼음 양을 줄이거나 커피를 더 진하게 잡는 편이 좋습니다.</p>
+    <p><strong>Q. 샷을 식힌 뒤에 부어도 되나요?</strong><br/>가능하지만 식으면서 향이 날아가고 산미가 두드러질 수 있습니다. 추출 직후 바로 붓는 방식이 일반적입니다.</p>
+    <p><strong>Q. 우유 대신 오트 음료나 두유를 써도 되나요?</strong><br/>사용할 수 있습니다. 다만 찬 상태에서 커피의 산과 만나 분리되는 제품도 있으니, 소량으로 먼저 시험해 보시기 바랍니다.</p>
+    <p><strong>Q. 아이스 라떼와 아이스 아메리카노는 무엇이 다른가요?</strong><br/>아메리카노는 샷에 물을 더하고, 라떼는 물 대신 우유를 더합니다. 그래서 라떼는 훨씬 부드럽고 고소하며 커피의 쓴맛이 완화됩니다.</p>
+
+    <div class="closing-box">
+      <h3>정리</h3>
+      <p>아이스 라떼는 샷 1~2개, 차가운 우유, 잔의 절반가량 얼음을 쓰고 얼음 → 우유 → 에스프레소 순으로 붓는 것이 기본입니다. 비율은 레시피마다 다르므로 예시를 출발점으로 삼아 샷의 진하기와 우유 양을 한 가지씩 조절해 보시기 바랍니다.</p>
+    </div>
+<p style="font-size:12px;color:#a08070;margin-top:24px">참고: 바리스타 일반 레시피 기준을 정리한 것으로, 수치는 매장·장비에 따라 달라질 수 있습니다.</p>
+
+
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-24"><div class="rc-cat">☕ 추출 기법 심층 가이드</div><div class="rc-title">드립포트 고르는 법 — 주둥이 굵기와 용량, 전기·스토브형 장단점</div><div class="rc-date">2026. 11. 24</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-23"><div class="rc-cat">☕ 추출 기법 심층 가이드</div><div class="rc-title">가압 바스켓 뜻 — 일반 바스켓과 크레마·분쇄도가 다른 점</div><div class="rc-date">2026. 11. 23</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-22"><div class="rc-cat">☕ 추출 기법 심층 가이드</div><div class="rc-title">드립백 사용법 — 물 양과 온도, 나눠 붓는 횟수와 주의사항</div><div class="rc-date">2026. 11. 22</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#아이스라떼</span>
+      <span class="tag">#에스프레소</span>
+      <span class="tag">#홈카페</span>
+      <span class="tag">#우유</span>
+      <span class="tag">#바리스타</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>구성은 에스프레소, 차가운 우유, 얼음입니다.</strong></li>
+        <li><strong>샷 1개당 우유 3~6배 범위에서 취향대로 조절합니다.</strong></li>
+        <li><strong>얼음 → 우유 → 에스프레소 순서가 가장 흔합니다.</strong></li>
+        <li><strong>싱거워짐은 얼음을 충분히 채우고 샷을 진하게 잡아 줄입니다.</strong></li>
+      </ul>
+    </div>
+
+  </div>
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+</body>
+</html>

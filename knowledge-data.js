@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 218, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "아이스 라떼 비율 — 샷 양과 얼음 양, 싱거워지는 이유와 해결법",
+    date: "2026.11.29",
+    summary: "아이스 라떼는 재료가 단순해서 비율과 순서가 맛을 거의 결정합니다. 우유가 너무 많으면 커피 맛이 묻히고, 얼음이 많이 녹으면 금방 싱거워집니다. 아래 수치는 매장과 레시피마다 다르므로 출발점으로 삼아 취향에 맞게 조절하시기 바랍니다.",
+    link: "coffee-article-2026-11-29.html"
+  },
+  {
     id: 217, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
     categoryColor: { bg: "#fce7f3", text: "#9d174d" },
     title: "아인슈페너 뜻 — 비엔나커피와 같은 음료일까, 크림 비율과 농도",
