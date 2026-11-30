@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 219, emoji: "🔥", category: "로스팅 & 원두 과학",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "디가싱 뜻 — 갓 볶은 뒤 숙성 며칠이 적당한지, 핸드드립·머신 추출별 예시",
+    date: "2026.11.30",
+    summary: "로스터리에서 갓 받은 원두가 오히려 맛이 거칠거나 추출이 들쭉날쭉해서 당황하는 경우가 있습니다. 원인은 대개 원두 속에 남아 있는 이산화탄소이고, 이 가스가 빠지는 과정을 디가싱(숙성)이라고 합니다. 아래 일수는 로스터리마다 의견이 갈리므로 출발점으로만 삼으시기 바랍니다.",
+    link: "coffee-article-2026-11-30.html"
+  },
+  {
     id: 218, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "아이스 라떼 비율 — 샷 양과 얼음 양, 싱거워지는 이유와 해결법",
