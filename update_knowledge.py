@@ -151,6 +151,29 @@ if __name__ == '__main__':
         print('[WARN] 관련 글 삽입 중 오류: %s' % e)
 
     # ------------------------------------------------------------------
+    # 쿠팡 파트너스 카드 자동 삽입 (2026-12-01 추가)
+    # 새 글 주제(제목·본문 키워드)에 맞는 상품 카드를 본문 하단·관련 글 위에
+    # 하나 넣는다. ads_fix.py·internal_links.py 다음에 둔다 — 카드 위치가
+    # <!-- RELATED:BEGIN --> 바로 앞이라 관련 글 블록이 먼저 있어야 한다.
+    # H그룹(트렌드·시장·상식)은 신뢰도 보호를 위해 넣지 않는다.
+    # ------------------------------------------------------------------
+    try:
+        repo_dir = os.path.dirname(os.path.abspath(__file__))
+        cp = os.path.join(repo_dir, 'coupang_cards.py')
+        if os.path.exists(cp):
+            r = subprocess.run([sys.executable, cp, '--files', args.html],
+                               capture_output=True, text=True, cwd=repo_dir)
+            out = [l for l in (r.stdout or '').strip().splitlines()
+                   if l.startswith(args.html) or '대상:' in l]
+            print('\n'.join(out) or (r.stderr or '').strip())
+            if r.returncode != 0:
+                print('[WARN] coupang_cards.py 실패 — 새 글에 상품 카드가 없을 수 있습니다.')
+        else:
+            print('[WARN] coupang_cards.py 없음 — 새 글에 상품 카드 미삽입')
+    except Exception as e:
+        print('[WARN] 쿠팡 카드 삽입 중 오류: %s' % e)
+
+    # ------------------------------------------------------------------
     # IndexNow 즉시 색인 신청 (2026-08-08 추가)
     # 새 글 URL을 Bing·Yandex·IndexNow 네트워크에 즉시 통보한다
     # ------------------------------------------------------------------

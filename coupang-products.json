@@ -1,0 +1,104 @@
+{
+  "updated": "2026-12-01",
+  "note": "쿠팡 파트너스 Open API(파트너스 ID AF4166987) 조회 결과로 뽑은 카드용 상품 12종. 가격은 넣지 않는다(변동 오표기 방지). img/url 은 API 응답 원문이며 임의로 바꾸지 말 것.",
+  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "note_price": "가격·재고는 쿠팡에서 확인하세요.",
+  "products": {
+    "bean_geisha": {
+      "name": "에티오피아 아바야 게이샤 / 시다모 블랜드 중배전 원두 홀빈 리버벨커피, 1kg",
+      "productId": "8755487246",
+      "label": "☕ 산지·품종 이야기와 함께 고르는 원두",
+      "desc": "게이샤·시다모 계열을 1kg 홀빈으로. 글에서 다룬 산지·가공 방식 표기를 실제 상품 정보와 대조해 보기 좋습니다.",
+      "img": "https://ads-partners.coupang.com/image1/HtDQqPGgdSa_ewEdHoJcchANJIx5vwGSM9WABHmRojoiFTButX9_a86FOiRUPDLi-6wDhd8pGZb0V-Dg33cd9NalrzzrFyQoNyVnzkp3S_wOAmh28jqCeDgmr5gvW2HNWOdGtoPW2vy8q6PIX8QCQaZyyTivzzq-PSE0y8dxdPKSnB3RF6cNjenSBRmPvp7jeAitG_lNLJ_IiYS8PcGrB-KS_tnbQPICz7uAv7ftRwd5jGzldYMpkPgK9h6LqmiGcoYmyP8ALN7-W05N1CcBfvnNAtqSyI07c7SmsX9eTL6kJD-_XnmpgvwMZbNqRPIsZ8W5QZBhJKgivjHmYmdo-QGlRx65gX95YSfZfxlBQfwXITKUeSESjMzaPgrG05OIYenJDpzx9ZGzfi-mjyvlhVR5i5ABjtr1iKRrc1rnFPgbCtZqYE8dv0yfpgvHBgipcjJqo3rjZlDvEXTlHrrWobUT1B53J5RnQbqzaHptoKY7KK8LTw3nNFzsI5N7zrLbzNd7I67yhQ_D2TSco7Sx5dUzhOCz_aw=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8755487246&itemId=25454752493&vendorItemId=91836131300&traceid=V0-153-f4069febed38dc53&clickBeacon=c9335010-ed17-11f1-b213-204ec45cb60d%7E3&requestid=20261201084303994014522850&token=31850C%7CMIXED&pt=1&slot=5"
+    },
+    "bean_blend": {
+      "name": "루프트커피 커피 스페셜티 에스프레소 블렌드 원두커피",
+      "productId": "9210933178",
+      "label": "🔥 배전도·블렌드 이야기와 함께",
+      "desc": "에스프레소용 스페셜티 블렌드. 글에서 말한 배전도·산미·바디감을 같은 기준으로 비교해 볼 때 무난한 선택입니다.",
+      "img": "https://ads-partners.coupang.com/image1/plVzOx0Wq2opWOBZpneMri0zRBCik85qj2rdIuT_GxzBk2kv0w0kPt2_bjBCZkLs6fJ5VZy5vpyJPm40yl8t0rGJP03oy9De1adC1y5Ks4vdhhDKDpSdtcsiJ9QFWWRyt0lR7W1sxYR9IZoQT-RkP3LEX7qkhFbxxxxKFVKAoZWk-fg4pU_bnFJT5uCs_aWg143OtRsdoXlaPVp1Rtl91IQwgDJ0D12KBLhvrMJsa6IDg7ql2mKJuOSOaP7_I-ds-Y7nx-MH3ONbH7S6BTn55BaNKmQ8zAScDBKxg-P2RPJ7N3b9VpIMgrck7-ISo4L37AaPqRf0OQrhWohuJdyFiUFHxpRI5jdhCBbS267GWYYwx2No-_VTnMQGjsDPujDYP35TVOu79lSmlY2pgJ7RVj0490lu70HCzrHk4EkPLsRfypaNqspf1N6ZRHNIAa_ZrNlE3-uIwdLpzaTFZT3-ZgVQBKMPKJ057Q6Cp3FKqmw9KtSN9h_4IZ101fbg1cbW9OuCF_kZFsh8535iiaHPDfe1WY4JV5hHHLUhKSK4ezwmit2iUcM379ra3c1u-amM_H5RWnYcxAjd4C14OkbmY7MbWZxH",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9210933178&itemId=3747321601&vendorItemId=80224368366&traceid=V0-153-ef180e07fd6eb392&requestid=20261201084302665212439752&token=31850C%7CMIXED&pt=0&slot=3"
+    },
+    "keeper": {
+      "name": "[공간참견] 빈세이프 원두 보관 밀폐용기 원터치 차광 유리 커피 보관통, 스모키 브라운 1200ml",
+      "productId": "9693380067",
+      "label": "🫙 보관·숙성 이야기와 함께",
+      "desc": "빛을 막는 차광 유리와 원터치 밀폐 뚜껑. 글에서 설명한 보관 원칙(빛·공기 차단)을 그대로 적용할 수 있는 용기입니다.",
+      "img": "https://ads-partners.coupang.com/image1/Kj2OUglwL6ADGDjxKi9hPBN-RFN8uX8uKcRkasOsU56n9UTAA5ib6pR6oJ0-rhFGe9Xi9ZUMDyu48nEC7mNopCBbgEmfzKL4kWoIk_Y78HLq7EC6e_bwbcTF4nmtVYmjFCOqop3_el76hWGSsKe6PsQgldvIlDm9-4OaEvM4azXb2e7Oz7Tuc2uH0tHy1xEpjQODdd-J7HGUWdbZHurG_UM1h5SqhFe4IzJ1LsuRCG9JOwgfJpxsVAvOF6iq7TUZ6SPXyEpE4PRBr6A4Pm7TG9XLGjvH5hQAd_eAnyUzUj4xzmzCNX05_e0eGWlF25R3PfY5yfFVFEiXsFv4P3XZFmyFokMESTMDSinrFDpcxKgtDCHT1M4T7OhAFvub642lQ_dLb_ZrjktaUmDq550tCOyl7DS7DnDIceNoY4ldeAJjwE8JD0KSFixUOWxkQQgjkGXSZJ74CECAHHgVw6ACRkF8wVtQ7kYHbAqvZxzaZHJFL7PsaDb0cXhgJO9SE5bxVfJvP8nlHJVg-jFzUVZ1zchBUhISpozmIw==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9693380067&itemId=28992510377&vendorItemId=95453834055&traceid=V0-153-7b28d2960269ff22&clickBeacon=caade220-ed17-11f1-bf1e-6836ea87e4bb%7E3&requestid=20261201084306469286826603&token=31850C%7CMIXED&pt=1&slot=1"
+    },
+    "decaf": {
+      "name": "위크위크 콜롬비아 디카페인 슈가케인 원두 커피, 홀빈(분쇄안함), 1kg",
+      "productId": "9609327067",
+      "label": "🌙 디카페인 이야기와 함께",
+      "desc": "카페인을 줄인 콜롬비아 원두. 글에서 비교한 제거 방식 중 하나를 직접 맛보며 차이를 확인해 볼 수 있습니다.",
+      "img": "https://ads-partners.coupang.com/image1/HRR8opBMEv06BfltHRyW1bdWnfNGpwIJ2NUYbYt64XSfq8ILeYXuy315_v4KIovRoktEgPKH-WJ2LnpHPHarckfwCN3ByWP6FV9bTq3fgij7wSp5XhpONcnD6sGgNYGquy8_a2txw2VisTf_ebyLVYHKFCqK4otjlcyLvnH32f0qI0fbWQ8ZhEz829uPUYDJeOO3BmZdo5x_jmjxEl5xJPGGTMvE9d7X8P95FT4xY5jojnH34csSdmxf7i38Mj1qE6fDwswVV5RWy9hGwe8UasuJWRinMYP_zBBM71Pjmd62qNTL0F7LYZWNy2O0qeFxMRNIBJMe5vY5DkubPz5hocBA0sYH55Fo3YJConvCeqOTo_R_NoMl-oqVZvshdmmVNMKA_qnFjJK-xUyj15oePJpn4yM8rUl48ryhlJ00Beix8YQ_5vPXtAVAn9v9QTrn9WjMakUS9KJD9nWV7Lv39kE4MbuexMQqrtrd10DSHztQ1k3SBa_wVM9I9UK_bQPrkDwFom_RPSSoMthQXDWNm8sOaXewF_Z0cwkZKBWJHvkvdvpiGFfDW9RkmPeIWcpK6tuHxMQUelXPoY_8pfOIst4OLg==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9609327067&itemId=28688557684&vendorItemId=95657941940&traceid=V0-153-378703d7f3abb0cf&clickBeacon=c9e56200-ed17-11f1-a123-0b0b4550329d%7E3&requestid=20261201084305224035225137&token=31850C%7CMIXED&pt=1&slot=2"
+    },
+    "dripper_set": {
+      "name": "하리오 V60 입문용 핸드드립세트 1~4인용 VCND-02B-EX",
+      "productId": "4672486305",
+      "label": "☕ 글에서 설명한 순서를 그대로 연습하려면",
+      "desc": "드리퍼·서버·여과지가 한 세트. 글에 나온 뜸 들이기와 붓는 순서를 그대로 따라 해 보기 좋습니다.",
+      "img": "https://ads-partners.coupang.com/image1/zQh1xX2q5K3uZBKHzcB-scWlTticufUjtAco5cqFTPL0xzIAiQXU7QR6eZ_9jv5EYIPAKWi_en1wmbbj0BB20Adxu6w2yeFTR6KmkzPhhi3kDgKxQh6Xc38dAPBTdghLm1bjc2quY2dmsNUh8FqNBGNv2ioUs-PmwIjtF2_SLiCmlUJTSTZeWiboBf8IUz2TUtBiqF9llj7VRj5XGpd5jzZhrQf_R14wePMFehVHkUM-piu1F3jHNeak5OTax0x8V8IhyzZikbAXqG_cb9NOKW5LqJFL5cP-E3Iis27pxels9SuJUDpgFErH6Q3CG97M_DUHvRKyJoWZ4AcFlV5GmrvzvHJHY7owBWuJ9ncmjWAFD5YHYGgBvTN990PVDWMGNnVTFvbN2Ab9aC8i_16COefhe_EEysAaLVR99CpFHuDAM-R0VzQ8PPGoRyyzqWnqIk18U3EzpDbjcYjTvd08Wr5s4DOJ39ck4NfcDIwJhxbHy5DwUmy_nY1Ckx5e25JExLRhYLtNo9DDKA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=4672486305&itemId=5844065025&vendorItemId=73142357297&traceid=V0-153-b3a9f8cd95bef987&requestid=20261201084307690112532987&token=31850C%7CMIXED&pt=0&slot=8"
+    },
+    "handmill": {
+      "name": "칼딘 원목 세라믹 핸드밀 KC-7, 혼합색상, 1개",
+      "productId": "313645636",
+      "label": "⚙️ 분쇄도 조절을 직접 해보려면",
+      "desc": "세라믹 원두 날을 쓴 핸드밀. 글에서 말한 분쇄도 단계를 한 칸씩 바꿔 가며 맛을 비교할 때 씁니다.",
+      "img": "https://ads-partners.coupang.com/image1/i42sW7TaqxmXOmr_i4EJxRykFcv2pSpv49Kutg5pa5ZQJsJns354Jum7NY7YqClBm2kgQbJv8IcVZ3hinUFQVmURT7BAJrk63PmIamg1J1E_TrgVtVXRnH1IZiCIiGTrXuMnySHtHatJoI3YSXsE9ZAfQauoBx7L2HzHVqBO6Psz8qMgpLkxPBHmhflO3R4EVxP10eNiKt4E7bzbZ27gH3n5j8aUU4Tp4vdA18MEWWQ4IhtgyM97KJccIUtNGKqlO9Yxn5SFDNg5POPlpK0F0mS2sKoap0RZ2jXCtFroKcBhNoTbPZwDF2DK-CQLWDUzhQIpdZTmqGdTQsi0EAdSViAcudFCOSk54NbsWn9C6mIfoat36MDHARS_ZGFUSPpO6l_tJT9rE4WKzwwoMSOnkuOB3qrdFecioXjAs9IKNuEoSYbk7u81qQ2TcPdCXrBR8D4I8Y3w5VNWEzW2_jkB_7Ud6toA0kPdmV4IAcEpG6SDfc9vKyenWzRU7sAn77jnFPt_m3_aue-_5z1Dwj8PyB_L39ix",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=313645636&itemId=992027487&vendorItemId=5417891630&traceid=V0-153-f2a78a650ae9216f&clickBeacon=ccd26fd0-ed17-11f1-b7d3-4835ca5d36c5%7E3&requestid=20261201084310123114719071&token=31850C%7CMIXED&pt=1&slot=1"
+    },
+    "scale": {
+      "name": "빈플랜트 에스프레소 커피저울, 실버, BP-CS01",
+      "productId": "7939049994",
+      "label": "⚖️ 비율·시간을 숫자로 맞추려면",
+      "desc": "가루 무게와 받아낸 양을 재는 커피저울. 글의 샷 비율·수율 계산을 실제로 맞춰볼 때 기준이 됩니다.",
+      "img": "https://ads-partners.coupang.com/image1/n97VDfS5UWX6a_Ojn4VKlYRB6pi1HNyJY6NR-foHIBvGtJtnV9irrb9b2qveSx_-T7TSGxkNi2KUXaUD3NmS8RIEs_OeA_0zBWkr3fhhv5em-j1ojPUK1W4p4iqxtmp0XRyDbu7HCfif11S4OrFGBKTgVjQgpqc_1zmhxNAmQELIWjy5Ue7CebwJWtOwCGu4QxAqHEvzRdMMfVJErJUHi6fgOkI_EFFBhEYUzI2cpgyDQZ3lPwJW7U3-m-gdjQDqwdsLC-p6601hUjdYz8PiqOurstzTUX8_Lno47sbbUNRw1i2TXoG-ytVGfuoObKhIR4Tjuwiln6DmlBWkRsQjvaSLrWeRhTWfB98S1uJQW18KiitB2crjLXYY2N70nfkYBpAp-Qf_0S8L3B5O6yThNXkhQuk1nHFNkQe2Y6S-jlyGXGW9rfhIZXZ8nZZeJJbYV8XZwKxPYKkmzzofNPkVDFQT1Np6EpQWS2tDfxAuoHG25aV7__IH2I-YBmG61cM517myX3aTSA==",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=7939049994&itemId=21860763700&vendorItemId=92835869485&traceid=V0-153-7e1859aca021126a&clickBeacon=cd999060-ed17-11f1-8a8c-7cf9ff16342e%7E3&requestid=20261201084311433277227741&token=31850C%7CMIXED&pt=1&slot=4"
+    },
+    "temper": {
+      "name": "빈플랜트 플랫라인 커피 템퍼 58mm, 호두나무, 1개",
+      "productId": "8485403478",
+      "label": "🎯 탬핑·채널링 이야기와 함께",
+      "desc": "58mm 플랫 베이스 템퍼. 글에서 말한 수평 유지와 압력 감각을 연습할 때 씁니다. 쓰는 바스켓 내경이 58mm인지 먼저 확인하세요.",
+      "img": "https://ads-partners.coupang.com/image1/EoW1PeSX7-S1X177Eh54MnhIC4s9QhQEmofv0mqi8v_3toTeAXD_qYstAaFHhFq5Z3oX6JFNPJxRYHorWUp1CszJAE18OsRxt4YycPa5Yymf7ZLwPqWF9LlNlyretmM7DKWprNplupYE3SDSrjA4ov2OBOs76V9kIdDF1cnqum9EaU_0-mSbNXppLEH1b7l8j2OnWcvUrFFQXyA6AbYCGXLTEBX3364jdWS9BF8_AQu5jQrtUpDKjoSdxM9hbQwX4NzLXC-H4hYyCs56yY9-oErN438QeO7nMOqfxtbObRTBcPteYygiXUDKZMVFnwiUkemhYH_ga8C_-NbtHFh1r_GLAlVb5ALB6_1eKRzqqj4ruTuJywsJRDXkuiHHgXRHGHdvFQEbb1bwspvB0ltPAaFirg7RpYXQJzaWAe08kYnE69ebn5TAKyEZr-6vnwfBQQb28rz7POoHtRbV8gH6HMQKe-BlWhycEK1zRYbvH20eL7lgrxCB9vC86PrSWRjab6z7IEdSV69M",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=8485403478&itemId=24558323253&vendorItemId=91570586058&traceid=V0-153-ae3308f1a6509a10&clickBeacon=d7fb5700-ed17-11f1-abc4-4bb903351ec7%7E3&requestid=20261201084328827314234928&token=31850C%7CMIXED&pt=1&slot=4"
+    },
+    "pitcher": {
+      "name": "코휀하임 스텐304 눈금형 카페 우유 스팀피쳐 600ml",
+      "productId": "9553142827",
+      "label": "🥛 스티밍·라떼아트 연습용",
+      "desc": "600ml는 1~2잔용. 눈금이 있어 글에서 말한 우유 양을 매번 같게 맞출 수 있습니다.",
+      "img": "https://ads-partners.coupang.com/image1/MTSy_I2q1KNPTrC9MWHLe4ENi4HZjKHVOic6m6Z2m6DFwgnE8G4it-cRlD15AoqMRS7SVtzr6Vd3gVSLjLa_O4MxbEt8zr2U4y3LVYHM8xEDXi_H8Jb2VbiOssSHrZV3Gz1nFJFN6Q21sCbIQF3cFgMxwB621LQeyiGJZMe6noRVRrxZVfsp8L2z85upt3tVcfjG0n28X3inPTj04CtKEO0g_eIvcMISedE19XX4LEkryzGPneYG1nij0pkSN3Sep9c6d-1WuuZMskB3_YUv6nJAzVqUhUfbr2uVpH-SG7zqQFScGi3vDNgoUdBMooKs732JAnNuZGFb1eptc7pduKNF1bWRJ04OII6R432saagGOdLxUQFXFAYwssK1kfHU93r9PafuHCRtQEk6wXNssKfrlaoGgc-NIGi38tM_zsXQJbQ0o3mp7hR_fxmIlTPU3I_X3dxi9__EfgJYE7DO5shMJcBwFY-1JE1PR3S-Mxbg_4MTg-1zpG27sZZQuQUryr8XI5igGC7f8nql2toNPyg=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9553142827&itemId=28338677341&vendorItemId=95290932927&traceid=V0-153-c9dd0c40cb5de67b&requestid=20261201084312923285706306&token=31850C%7CMIXED&pt=0&slot=7"
+    },
+    "cup": {
+      "name": "제이커머스 홈카페 내열 도자기 라떼잔 세트 270ml 세라믹 바리스타",
+      "productId": "9706030846",
+      "label": "☕ 잔 크기·비율 이야기와 함께",
+      "desc": "270ml 내열 도자기 잔. 글에서 비교한 잔 크기와 샷·우유 비율을 실제로 담아 확인해 보기 좋습니다.",
+      "img": "https://ads-partners.coupang.com/image1/i-jLeZVJnu8HsxSPi42VJcJf-_hkDzqWIvgFE9twgf8EceIEqneA18AXrgUfmvKg26_qNIl-h1Nk9y-Dpmu9Hzq80mCgpVfStMaIPjt6JmR2LlQi7dx1pqz77ZH8CAXAw4tYRbjXok8MMgzb25kVovCylcVbV8Rg37dtiGpX8MjBLv-L7FMF3CB9olgzYAEW4xXngV9j9ckh34d2tJwpeaFUlzpdn4CS_P5F0Dv5YHCS_xpiV0Q0_Cp2Fplxr_2rBdX6IN50OxUUgVg5tMmpPMnLDPRn2Wzm65v1BJMZQd0KBfFxuuPQCiw524dpVg8umnMZ8kdz0551RqzcwEtfnEvWbLGSJpj56BxWmPu1xm8nwHvQfM2OlzBhBbCvPf2cCWL03b3_dbLvq6rNNLZuRDwaLBw9ouY7GZzJDzfNtgYG6rj6J0ow27W8nPE_CCPYlbdUf_WNHEN30ed_RrXfJs5fNT586OmqArTFbLFWz-8Xw_pgUYaijSCvQQ4g78tyNvOqTMegtlbro_xlA9o6OVEWNkbndH838iVBAuToTQCXqfE=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9706030846&itemId=29037599328&vendorItemId=96035271033&traceid=V0-153-3ddc017d9da00d09&requestid=20261201084314079277228515&token=31850C%7CMIXED&pt=0&slot=8"
+    },
+    "book_exam": {
+      "name": "이기적 바리스타 2급 필기 기본서",
+      "productId": "9019382475",
+      "label": "📘 필기 출제 범위 3과목 대비",
+      "desc": "이론과 예상문제로 구성된 2급 필기 기본서. 글에서 정리한 3과목 순서대로 따라가기 좋습니다.",
+      "img": "https://ads-partners.coupang.com/image1/xSE-5BBmSkt2sixyxeQRkQdNVfxzhDnwzdyc-O5fyA_IM1i9Zsv76d2Epznk_ehr0YEaw67I7BPpCKGZwhGqtouw4Fj_f3OwNzZklIIuvrg3AsrYdrEs1CP9wAThBilBYGNPgSMV-DLE0Pk28kHiby7zKCBG2-vYh5LPnqT628XwtYMAmRQ04N3J51zDlMWTR6y8GfpH6GN9SS-A29a6J12eJApaWIirw4_2UwlVOMXr-jzUf-fNysUi5Inx7fdvZdwQvTF8g4TrWJuRrP1nEyuPN7T7EKka4m7_dTd7Pbr5y2AKrMFNx42dyl8s_9jVHCevu91-7qADp_BjORZm0vNLnA7e2R6sCtvN2vkniC3Grj7dsr4UfW4a-MIyPkq6RhbmlcYLW0fJ3pWpAAHt7ldT4HycfPtgqzlMM0egx3Ig6m7QaAxk26Ih92LS9iC-1ANJwXp8I1I_R8ohf7Uac5_-s4ia-iuCb52ilchZR1ya38AOJmOWS0s7h-z721P9u0ARZfZEDVVi0JRozrocIqTteUs=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=9019382475&itemId=26444263717&vendorItemId=93419808019&traceid=V0-153-18671e1f6b83474d&requestid=20261201084320852132382413&token=31850C%7CMIXED&pt=0&slot=4"
+    },
+    "book_startup": {
+      "name": "카페 실무 매뉴얼 개정판",
+      "productId": "5392970473",
+      "label": "🏪 창업·운영 실무 참고서",
+      "desc": "카페 운영 실무를 다룬 책. 글에서 짚은 원가·위생·행정 절차를 실무 쪽에서 더 넓게 볼 때 참고됩니다.",
+      "img": "https://ads-partners.coupang.com/image1/BIXbWO9sQQVKF8uGBOlKtl78SD0MhSn10EiixVgdEgh9BkntMQCLYtnjtbfDbzA7YX9sS4zZxKmMEJfx2Ab2HjBAVlJ-UXgOa5RPyqwoXGjEmJKCO64rLdkakrMA-4kRE3FCiJ9Q4AfXqgxe3PoTM8Y0cJ2t91APzmxQ4U-cdujmbAPv6cGBMibDaWlktfZE5rV3XkjsTleGyQp63wNkRNnFY0z7hbN2k4_1HdTw_RSLDPxXqot1W1YVXUHrTtEjDNS7EJW96wx--QftlhGsyj4bLPoWz3fQ938aY2Y_-7uLlsQQxOknGQCjxq5ONr0hyfDsOMBKf34SnVR82fTXNx_Zey22gD3EQNfsG30e9fwHe7_rAO-2YrPbCVkssSoD-5POSP3y3qmnfWtX4Dbtd0bfSjS_UIOMDjYC4Ia8jGl-sWUJT4qmNuoQe34zbqTjjdZNJuG4Nerkwu25m-uNPGdx5BiI91Ul2Z40rT0q0lHr911tZBcf6gXgx425LaAx_i5e1r-tCAPZgqDZtzq9oQM=",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF4166987&pageKey=5392970473&itemId=8047451580&vendorItemId=75336015137&traceid=V0-153-1f98ebed20019754&requestid=20261201084316666035228886&token=31850C%7CGM&pt=0&slot=2"
+    }
+  }
+}
