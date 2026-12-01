@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 220, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "하리오 V60 드립 하는법 — 물 양과 온도, 뜸 들이는 시간과 분쇄도",
+    date: "2026.12.01",
+    summary: "V60은 구조가 단순해서 붓는 속도와 분쇄도에 따라 맛이 크게 달라집니다. 처음에는 레시피를 고정하고 분쇄도만 바꿔 가며 맛을 비교하는 것이 가장 빠른 방법입니다. 아래 수치는 출발점이며, 원두와 취향에 따라 조절하시기 바랍니다.",
+    link: "coffee-article-2026-12-01.html"
+  },
+  {
     id: 219, emoji: "🔥", category: "로스팅 & 원두 과학",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "디가싱 뜻 — 갓 볶은 뒤 숙성 며칠이 적당한지, 핸드드립·머신 추출별 예시",
