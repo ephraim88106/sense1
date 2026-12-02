@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 221, emoji: "🏪", category: "카페 창업 & 운영 실전",
+    categoryColor: { bg: "#fee2e2", text: "#991b1b" },
+    title: "머신 백플러시 하는법 — 세정제 사용 순서와 청소 주기",
+    date: "2026.12.02",
+    summary: "샷을 내릴 때마다 그룹헤드 안쪽과 3방향 밸브 쪽에는 미세한 가루와 커피 오일이 조금씩 남습니다. 이것을 물이나 세정제로 역방향 세척하는 작업이 백플러시이며, 방치하면 샷에서 묵은 맛이 나고 밸브가 막힐 수 있습니다.",
+    link: "coffee-article-2026-12-02.html"
+  },
+  {
     id: 220, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "하리오 V60 드립 하는법 — 물 양과 온도, 뜸 들이는 시간과 분쇄도",
