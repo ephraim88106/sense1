@@ -37,6 +37,24 @@ OG_IMAGE = SITE + "/assets/og-default.png"
 NAVER_VERIFY = "0d44ca9b47a5e8f1d584a6f516ad1b3cf4a82faa"
 TODAY = datetime.date.today().isoformat()
 
+# 2026-12-03: 운영자(사업자) 표기 — ephseed.com·expectant.ephseed.com 에 이미 공개된 값만 쓴다.
+BIZ = {
+    "name": "에브라임 시드(Ephraim Seed)",
+    "ceo": "김남호",
+    "reg": "359-05-03748",
+    "addr": "인천광역시 연수구 아카데미로 446",
+    "tel": "010-5944-0714",
+    "mail": "ephraimseed88@gmail.com",
+}
+
+# 2026-12-03: 지식 글 본문은 knowledge-article.html 한 파일이 ?id=N 으로 그린다.
+#   정적 canonical(/knowledge-article)은 8단어 빈 템플릿을 정본으로 만들어
+#   모든 지식 글을 그 템플릿의 중복으로 처리하게 했다.
+#   → 이 파일에는 canonical·og:url 을 정적으로 넣지 않고,
+#     페이지 스크립트가 글별 자기 URL 로 넣는다.
+DYNAMIC_PAGES = {"knowledge-article.html"}
+NO_SITEMAP    = {"knowledge-article.html"}   # 껍데기라 사이트맵에서 뺀다
+
 # robots.txt 에서 차단 중인 문서 + 사이트맵에 넣지 않을 것
 EXCLUDE = {"kca.html", "404.html"}
 # 검색엔진 소유확인용 파일 — 색인 대상이 아니므로 사이트맵/메타 주입에서 제외
@@ -156,7 +174,10 @@ def build_block(fname, src):
         '<link rel="icon" href="/favicon.ico" sizes="any">',
         '<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">',
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">',
-        '<link rel="canonical" href="%s">' % url,
+    ]
+    if fname not in DYNAMIC_PAGES:
+        parts.append('<link rel="canonical" href="%s">' % url)
+    parts += [
         '<meta name="robots" content="%s">' % (
             'noindex,follow' if is_noindex(fname)
             else 'index, follow, max-image-preview:large, max-snippet:-1'),
@@ -164,7 +185,10 @@ def build_block(fname, src):
         '<meta property="og:site_name" content="%s">' % esc(SITE_NAME),
         '<meta property="og:title" content="%s">' % esc(title),
         '<meta property="og:description" content="%s">' % esc(desc),
-        '<meta property="og:url" content="%s">' % url,
+    ]
+    if fname not in DYNAMIC_PAGES:
+        parts.append('<meta property="og:url" content="%s">' % url)
+    parts += [
         '<meta property="og:locale" content="ko_KR">',
         '<meta property="og:image" content="%s">' % OG_IMAGE,
         '<meta property="og:image:width" content="1200">',
@@ -241,14 +265,48 @@ def fix_file(path):
     block = build_block(fname, src)
     src = re.sub(r"[ \t\n]*</head>", "\n" + block + "\n</head>", src, count=1, flags=re.I)
 
+    src = fix_bizfooter(src)
+
     with open(path, "w", encoding="utf-8") as f:
         f.write(src)
     return "ok"
 
 
+# ── 운영자(사업자) 정보 푸터 ──────────────────────────────────────────
+# 2026-12-03: 감사에서 coffee 사이트에 사업자 정보가 없다고 지적됨.
+#   seo_fix.py 가 모든 페이지 </body> 직전에 같은 블록을 넣어 새 글에도 자동 적용된다.
+FOOT_BEGIN, FOOT_END = "<!-- BIZINFO:BEGIN -->", "<!-- BIZINFO:END -->"
+
+
+def bizfooter_block():
+    return (
+        FOOT_BEGIN + "\n"
+        '<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;'
+        'color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">\n'
+        '  <p style="margin:0;">%s · 대표 %s · 사업자등록번호 %s</p>\n'
+        '  <p style="margin:2px 0 0;">%s · 전화 %s · 이메일 %s</p>\n'
+        '  <p style="margin:2px 0 0;">© 2026 %s All Rights Reserved</p>\n'
+        "</div>\n"
+        % (BIZ["name"], BIZ["ceo"], BIZ["reg"], BIZ["addr"], BIZ["tel"], BIZ["mail"], BIZ["name"])
+    ) + FOOT_END
+
+
+def fix_bizfooter(src):
+    # 재실행 안전: 기존 블록과 그 앞뒤 빈 줄을 함께 지운 뒤 </body> 직전에 다시 넣는다.
+    src = re.sub(r"(?:[ \t]*\n)*[ \t]*" + re.escape(FOOT_BEGIN) + r".*?" + re.escape(FOOT_END) + r"[ \t]*\n*",
+                 "", src, flags=re.S)
+    m = re.search(r"[ \t]*</body>", src, flags=re.I)
+    if not m:
+        return src
+    head = re.sub(r"\n{2,}$", "\n", src[:m.start()])
+    return head + "\n" + bizfooter_block() + "\n" + src[m.start():]
+
+
 def write_sitemap(files):
     # --- 2026-09-07 색인정리: .noindex 목록에 있는 페이지는 sitemap 에서 제외 ---
     files = [_r for _r in files if not is_noindex(_r)]
+    # --- 2026-12-03: 내용 없는 껍데기(knowledge-article.html)는 사이트맵에서 제외 ---
+    files = [_r for _r in files if _r not in NO_SITEMAP]
     urls = []
     for fname in files:
         pr = "1.0" if fname == "index.html" else ("0.9" if fname in ("knowledge.html", "board.html") else "0.7")

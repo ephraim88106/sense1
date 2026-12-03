@@ -61,9 +61,28 @@ def _load_ignore():
 IGNORE = _load_ignore()
 
 
+def _load_noindex():
+    """.noindex — seo_fix.py 가 noindex 를 넣고 사이트맵에서 빼는 목록.
+    2026-12-03: 이 페이지들은 의도적으로 사이트맵 밖이므로 점검 경고에서도 뺀다."""
+    path = os.path.join(ROOT, ".noindex")
+    s = set()
+    if not os.path.exists(path):
+        return s
+    for line in open(path, encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            s.add(line)
+    return s
+
+
+NOINDEX = _load_noindex()
+
+
 def is_excluded(rel):
     name = os.path.basename(rel)
     if name in EXCLUDE_NAMES or EXCLUDE_PATTERN.match(name):
+        return True
+    if rel.replace(os.sep, "/") in NOINDEX:
         return True
     return any(fnmatch.fnmatch(rel, p) or fnmatch.fnmatch(name, p) for p in IGNORE)
 

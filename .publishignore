@@ -15,3 +15,11 @@ stephen*.html
 
 # 주식보고서 아카이브
 *주식보고서.html
+
+# 2026-12-03: 색인 정리 — 껍데기/유틸 페이지
+# knowledge-article.html 은 ?id=N 으로 지식 글을 그리는 껍데기라 사이트맵에서 뺐다.
+#   (글별 canonical 은 페이지 스크립트가 자기 URL 로 넣는다)
+# login·qna 는 색인 대상이 아니어서 .noindex 에 추가했다.
+knowledge-article.html
+login.html
+qna.html
