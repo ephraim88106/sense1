@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>커피 선물 추천 — 드립백·원두·더치커피, 받는 사람에 맞추는 기준 | 바리스타 스페셜티</title>
+  <meta name="description" content="커피 선물은 받는 사람의 장비와 취향에 따라 형태를 고르는 것이 핵심입니다. 드립백·원두·콜드브루의 차이, 받는 사람별 선택, 포장과 유통기한, 예산대별 구성까지 정리했습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-03-gift">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="커피 선물 추천 — 드립백·원두·더치커피, 받는 사람에 맞추는 기준 | 바리스타 스페셜티">
+<meta property="og:description" content="커피 선물은 받는 사람의 장비와 취향에 따라 형태를 고르는 것이 핵심입니다. 드립백·원두·콜드브루의 차이, 받는 사람별 선택, 포장과 유통기한, 예산대별 구성까지 정리했습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-03-gift">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-03T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-03T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-03-gift#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-03-gift", "headline": "커피 선물 추천 — 드립백·원두·더치커피, 받는 사람에 맞추는 기준 | 바리스타 스페셜티", "description": "커피 선물은 받는 사람의 장비와 취향에 따라 형태를 고르는 것이 핵심입니다. 드립백·원두·콜드브루의 차이, 받는 사람별 선택, 포장과 유통기한, 예산대별 구성까지 정리했습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-03", "dateModified": "2026-12-03", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">☕ 커피 선물</span><span class="badge">드립백</span><span class="badge">구매 가이드</span></div>
+    <h1>커피 선물 추천<br/>— 드립백·원두·더치커피, 받는 사람에 맞추기</h1>
+    <p class="subtitle"><strong>커피 선물은 형태가 절반입니다.</strong> 장비 없이 바로 마실 수 있는 드립백·콜드브루는 실패가 적고, 원두는 장비를 갖춘 사람에게 맞습니다. 받는 사람 기준으로 고르세요.</p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 3일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 7분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+    <div class="hook"><p>커피를 좋아하는 사람에게 무엇을 줄지 고민될 때가 많습니다. 원두는 취향을 타고, 장비는 호환을 따져야 합니다. <strong>받는 사람이 추가로 준비할 것이 없는 형태</strong>부터 생각하면 선택이 단순해집니다.</p></div>    <div class="summary-box"><h3>이 글에서 확인할 수 있는 것</h3><ul><li>드립백·원두·콜드브루의 차이</li><li>받는 사람별 선택 기준</li><li>포장과 유통기한 확인법</li><li>예산대별 구성 예시</li><li>함께 주면 좋은 것</li></ul></div>    <div class="data-highlight"><div class="data-card"><span class="num">3가지</span><span class="label">드립백·원두·콜드브루</span></div><div class="data-card"><span class="num">8개입</span><span class="label">드립백 세트의 흔한 구성</span></div><div class="data-card"><span class="num">개별 포장</span><span class="label">보관에 유리한 형태</span></div><div class="data-card"><span class="num">쇼핑백</span><span class="label">선물 포장 확인 항목</span></div></div>
+    <h2 class="section-title">1. 선물은 '취향'보다 '쓰기 편함'</h2>
+    <p>커피를 잘 모르는 사람에게 원두를 선물하면 보관과 분쇄에서 막히기 쉽습니다. <strong>받는 사람이 추가 장비 없이 바로 쓸 수 있는 형태</strong>가 실패가 적습니다. 드립백은 물만 있으면 되고, 콜드브루 원액은 물이나 우유에 타기만 하면 됩니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>형태</th><th>필요한 것</th><th>잘 맞는 사람</th><th>주의</th></tr></thead>
+      <tbody>
+        <tr><td>드립백</td><td>뜨거운 물, 컵</td><td>커피를 가끔 마시는 사람</td><td>개봉 후 밀봉 보관</td></tr>
+        <tr><td>분쇄 원두</td><td>드리퍼·필터 또는 머신</td><td>이미 장비가 있는 사람</td><td>분쇄 후 향미가 빨리 변함</td></tr>
+        <tr><td>홀빈 원두</td><td>그라인더</td><td>그라인더를 가진 사람</td><td>장비 없으면 사용 불가</td></tr>
+        <tr><td>콜드브루 원액</td><td>물·우유, 얼음</td><td>여름철, 진한 커피를 좋아하는 사람</td><td>개봉 후 냉장 보관</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-title">2. 받는 사람별 선택</h2>
+    <div class="tip-box">
+      <div class="tip-title">이렇게 나눠 보세요</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>커피를 잘 모르는 사람</strong> — 드립백 세트. 물의 양과 시간이 포장에 적힌 제품이 편합니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>장비를 갖춘 사람</strong> — 원두. 산지·배전도 표기를 확인하고, 받는 사람이 선호하는 맛을 한 번 물어보세요.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>카페인을 줄이는 사람</strong> — 디카페인 원두나 디카페인 드립백. 제거 방식 표기를 함께 보면 좋습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>여럿이 나눠 마시는 자리</strong> — 개별 포장된 드립백 여러 종 세트가 무난합니다.</div></div>
+    </div>
+
+    <h2 class="section-title">3. 포장과 유통기한</h2>
+    <p>선물은 포장이 절반입니다. <strong>쇼핑백 포함 여부</strong>와 <strong>개별 포장인지</strong>를 확인하세요. 원두는 로스팅 후 시간이 지나면 향이 줄어들므로, 제조일이나 로스팅일이 표기된 제품이 좋습니다. 드립백은 개별 질소 포장이면 보관이 쉽습니다. 콜드브루 원액은 냉장 유통 여부와 개봉 후 보관 기간을 확인하세요.</p>
+
+    <h2 class="section-title">4. 예산대별 구성</h2>
+    <table class="compare-table">
+      <thead><tr><th>예산</th><th>구성 예시</th><th>어울리는 자리</th></tr></thead>
+      <tbody>
+        <tr><td>1만~2만 원</td><td>드립백 8개입 또는 콜드브루 원액 소용량</td><td>가벼운 감사 인사, 동료 선물</td></tr>
+        <tr><td>2만~3만 원</td><td>원두 4종 세트, 드립백 3종 세트</td><td>생일, 집들이</td></tr>
+        <tr><td>3만~4만 원</td><td>드립백 4종 선물 세트 + 쇼핑백</td><td>거래처, 감사 표현</td></tr>
+      </tbody>
+    </table>
+    <div class="note-box"><div class="note-label">참고</div>커피는 기호품이라 취향을 맞추기 어렵습니다. 확신이 없다면 <strong>여러 종을 조금씩 맛볼 수 있는 세트</strong>가 안전합니다. 한 종류를 큰 용량으로 사는 것보다 실패가 적습니다.</div>
+
+    <h2 class="section-title">5. 함께 주면 좋은 것</h2>
+    <p>드립백에는 머그잔이나 드립 전용 컵을, 원두에는 밀폐 보관통을 함께 주면 실용적입니다. 다만 세트 가격이 올라가므로, 예산이 정해져 있다면 커피 자체의 구성과 포장에 먼저 쓰는 편이 낫습니다.</p>
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-gridwrap{margin:40px 0 0}
+.cp-gridhead{font-size:20px;font-weight:900;color:#2c1810;margin-bottom:6px;line-height:1.4}
+.cp-gridlead{font-size:14px;color:#6b5a50;line-height:1.6;margin-bottom:18px}
+.cp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.cp-item{display:flex;flex-direction:column;background:#fff;border:1px solid #e8d8c8;border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-item:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-item img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;padding:8px;border-bottom:1px solid #f0e8de}
+.cp-itembody{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px;min-height:126px}
+.cp-badge{align-self:flex-start;font-size:10px;font-weight:900;letter-spacing:.03em;color:#166534;background:#dcfce7;padding:2px 8px;border-radius:20px}
+.cp-itemname{font-size:13.5px;font-weight:700;line-height:1.45;color:#2c1810}
+.cp-why{font-size:12px;color:#8a6a5a;line-height:1.5}
+.cp-itemcta{margin-top:auto;padding-top:4px;font-size:12px;font-weight:900;color:#c8860a}
+.cp-disc{margin:10px 0 0;font-size:11px;line-height:1.55;color:#a08070}
+@media (max-width:520px){.cp-grid{grid-template-columns:repeat(2,1fr);gap:10px}.cp-itemname{font-size:12.5px}}
+</style>
+<div class="cp-gridwrap">
+  <div class="cp-gridhead">이 글에서 고른 커피 선물 5종</div>
+  <p class="cp-gridlead">1만 원대 드립백부터 4종 선물 세트까지, 받는 사람과 자리에 맞춰 고를 수 있게 폭을 넓혔습니다. 모두 로켓배송 상품이며, 가격과 재고는 쿠팡에서 확인하세요.</p>
+  <div class="cp-grid">
+    <a class="cp-item" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9600020392&amp;itemId=28658736062&amp;vendorItemId=95600958549&amp;traceid=V0-153-9e7a3d2d8b27e693&amp;clickBeacon=95679450-ef0e-11f1-9217-fffbb1589aa0%7E3&amp;requestid=20261203204213887249459903&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=1" target="_blank" rel="nofollow sponsored noopener"><img src="https://ads-partners.coupang.com/image1/IJUUT0bcc18FqsWkIFzrGL5zdMQu6W01DOBSMB8PSrrBgv7rajnH-S2rFwa0DgaGjOucWdpJEEdPnOUtsiTTe15cDFLPeBV2VnK0OWte6lCEQovvI5ofxM8ENSuF7ObKqxPDQe4HxvUE7gKafHLcxvvlnWFyzhh4sDLTJD1Ez6Q8uMYS4d0mQBl60QJE1HQfKJeX_wPHIQMYKccQVenGDZt_op7PgQg5utIxxMIaGmk-WdLfp9t-OhUbanI5lNLP5BLZtYNdfBo2V9wqu7WjlOQbCJdZ-4nW3rHLdZbOaau2Ft-2KcWlPl3BReViFsnlS9_QZCaAzRAPcKPozJiggBqSIas1FBT4x-G4nU6u2K9E1f0Xe97bQB8a7QakcNLuwsvylEE2Ch6ycPCBrRDN-gJ6bB65y2WmLyqj-n8XSbM4xu0mm63_Rc2Watsz48pfwZHRwvnI8ZV9gVzUgpFHsjBKxXHKv5TonaX6k8W8XRNupswfu1Io1cKs52wylAbI4g==" alt="빈브라더스 벨벳화이트 에티오피아 블렌드 드립백 커피, 11g, 1개, 8개입" width="240" height="240" loading="lazy"><span class="cp-itembody"><span class="cp-badge">로켓배송</span><span class="cp-itemname">빈브라더스 벨벳화이트 에티오피아 블렌드 드립백 커피, 11g, 1개, 8개입</span><span class="cp-why">에티오피아 블렌드 드립백 8개입</span><span class="cp-itemcta">쿠팡에서 보기 &rarr;</span></span></a><a class="cp-item" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9257704691&amp;itemId=219010938&amp;vendorItemId=95422609649&amp;traceid=V0-153-4ede253cdb70f962&amp;clickBeacon=95679450-ef0e-11f1-8f89-980b2deddd1e%7E3&amp;requestid=20261203204213887249459903&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=3" target="_blank" rel="nofollow sponsored noopener"><img src="https://ads-partners.coupang.com/image1/mSQ9WTj6JUQXW4mkmf3veEenDZTvWRoRxI3_zZuj3iitxljU9xp-gie1v0rSAdcVAHAbLFF65lg72nJ_kZKqWJ2oucnPJ2dY9lqfNdS6k1gXKtbNs5Y0tKin-aa25zR5POSxsAsUx_wLqJ8QEw6X04UyoG4rBvCslyiem1CypuKenTZB1Kkflzi7QLK-DjToFAacbyfuUCuFV_NFORb3iqwJoZNaZyZz8vuzJA1JSCxRgDcgo0S1j2nHBIelrLTIVNOiF8p_2Eaya3VmkOhGHfNHkSbEyvU-OMmMexruXlIOJ7giXbABM6aad6boYbFuT8uniepgT9f4GQAiDvThqvxFG0M6smHq1wSzwKlEK1OoDKlwuNXOs8UjHleRukVzZP4rRFXfrKNkWkCNS_n_rmqTbInuY8HNsxJEOOQ9Yxm-F6CuFS13rgmBeiQNa5yLKnlHOYJYfOBuVk2FYaHnFY2MPVo0UrHSLSSG5jxPHc21CbauA8AL-aPnGmUdvyH6-agoO8b6SRMnDy8j78vKRj06" alt="카페베네 콜드브루 블렌드 더치커피 선물세트, 750ml, 2개입, 1세트, 단품" width="240" height="240" loading="lazy"><span class="cp-itembody"><span class="cp-badge">로켓배송</span><span class="cp-itemname">카페베네 콜드브루 블렌드 더치커피 선물세트, 750ml, 2개입, 1세트, 단품</span><span class="cp-why">콜드브루 원액 750ml 2병 세트</span><span class="cp-itemcta">쿠팡에서 보기 &rarr;</span></span></a><a class="cp-item" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=8834343430&amp;itemId=25743727683&amp;vendorItemId=95321713946&amp;traceid=V0-153-b5aac106dd906a3c&amp;requestid=20261203204215717169950676&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=7" target="_blank" rel="nofollow sponsored noopener"><img src="https://ads-partners.coupang.com/image1/e_6Vij1xxs4j-_E4ezO1mFuXM6A8ER3eVD7AOhkjgr2OcnEnAzoZW5OMXMSJvviIuB6Ygn5GWsAqkX0TCZYtz0t-fNft3Y8yImbkQGP-lBy6DhxWTGhBTdLgWmd4o04zlVwpg-s7QQWUFhNua5yucIMkRErbc3E4XM9KlhEg2t3YbihtnCtm0lP8WY5PLxbQ2AZHjqapTVAW18IpXODT_RyIMNP55RkqpSBMItNZVKWlLpEiieBsM9OSODTk-coIbzXTiAx3ypV43NIaegDu6cUTZG86tgDGCiIEpktlI8PNkMq8DleXx8k_xQPiAy58DfMIg-syDj7tWRSHQRztfVlEjX1D8nAQnpdO6MxGtlZWl7r_NYS_3dPKXMlniZK6wceeE4z8_3g_oO1xUUOFiNI2QKtZgghZMprjJ3va__jEZu6B8phaTbCqFaGgMBufKSpV8K0VJrViqRb1bqRgsVh-OIEFEVWn1YqW_hVj-HFOdFRBoImOGB8ocBhInuysx02_Ms1QI5ij4Kfes2Fjsl2Ee8A7RrTcX-G6DP1koO10iQ==" alt="[국제대회 수상] 파즈커피 강릉사계 스페셜티 원두 4종세트 홈카페 에스프레소 블렌드" width="240" height="240" loading="lazy"><span class="cp-itembody"><span class="cp-badge">로켓배송</span><span class="cp-itemname">[국제대회 수상] 파즈커피 강릉사계 스페셜티 원두 4종세트 홈카페 에스프레소 블렌드</span><span class="cp-why">스페셜티 원두 4종 세트</span><span class="cp-itemcta">쿠팡에서 보기 &rarr;</span></span></a><a class="cp-item" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9519538680&amp;itemId=28346085232&amp;vendorItemId=95298266104&amp;traceid=V0-153-7f68dda1952fb31d&amp;clickBeacon=9671b150-ef0e-11f1-b2a4-55d7267edbe1%7E3&amp;requestid=20261203204215717169950676&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=3" target="_blank" rel="nofollow sponsored noopener"><img src="https://ads-partners.coupang.com/image1/bBNZQhvkdf97dgBHbE2If4EwqZcPvjOFYEVy7HXqTBQVa8Gx1VEC5gFnvmTfB9DYHf3sg_UAxr9yHB6N2aEru0KLhmVuuClw1uQJ9nLSpbZLi3BlN_-gn7BQvh2qjacAEdzgL7vQfVBsat7h4a7wUAPa9italiPyyYGiLjcVtLBiT_qbHngZUzo_oGHcKshjltkSxTadhFZOnVgcyqD_w_nr2OxjM9jIFfJiAnf_GzxvnPUiZNmJVBYhVpp83vm8SskXVb5u3bqG11QUqB4rKI_u7k0twx0Yy-goP1QC4k4je17chkZvzugJXHI16sxnkxd9CwTWSGGqemML9ZNzi7n8cFNpSKCN4v5hlIa7WSCQUMyP6KsAR-ZHQO3YOT56sU3tjSfPYkSIaCD_s6-N3TqxQ3RY8N7pZXDdxNtFrBtbpJX_fWabsWpfP5BIojy3J6ZBZsTToyUPqB_hvUiT0LjOcDn_LrM-t4omS-QGAISRS6u1W-hYMwBGpIeUGmoCqk01t69b6gc=" alt="MMM 챔피언 커피드립백 세트, 1세트, 드립백 3종 x 7p" width="240" height="240" loading="lazy"><span class="cp-itembody"><span class="cp-badge">로켓배송</span><span class="cp-itemname">MMM 챔피언 커피드립백 세트, 1세트, 드립백 3종 x 7p</span><span class="cp-why">드립백 3종 x 7개입 세트</span><span class="cp-itemcta">쿠팡에서 보기 &rarr;</span></span></a><a class="cp-item" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9589170179&amp;itemId=28624908222&amp;vendorItemId=94700306151&amp;traceid=V0-153-cb3ccf349c6258bb&amp;requestid=20261203204215717169950676&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=9" target="_blank" rel="nofollow sponsored noopener"><img src="https://ads-partners.coupang.com/image1/Dc6KH2a7jsSuCyKFDVwcYQD_pcNJlNY1gauf6Hl37KnJZqgh1EzpE3v0eEnSFOf3_dTbl9XqrQ7za-5h1KaiC4KioW5XELTB3Pcd7zDyYmJAx00Sya9HpVxJihKQWWJqOwD_NJ1NEG0eU-nB5MU49X28GviBJ1q0MF3bFrQiRartVltyGs8z3jRjTDpwLN9legb-fNimimRb-SnNAIOuGKVTOZM8C3yLpqkVReWyHtOGvfg_8ynrWwfeFr8KjrhrjgoNka4CPLa_pnHI0RaZSy3l5-OQZlPb2WtB8uRFASV6kovD5Vs51FVg8dP493dGYcvu5_V9P_czHT4tG2naGjMGtWW444YtvdQ-uzubBZGnkqM9RgX4BMJe4yat9m8WJ-uMroSYQvwy2pWslTZ-_LsS7tBG4XzgtmHPe3a2rHFXG8qwqzBTjFq-l3Xj2DqaEqEghpqwhrLrw4RWFKqaOL7Hk7E5sp8zGCl4-jHViOpC0RzY0wVJ7aOwkBzbn_Key_AN4dzbQWoMNZfNNuviYWNPJ5eYF6TJOqmadQfKJFrMYg==" alt="고급 드립백 커피 4종 선물 세트 + 쇼핑백" width="240" height="240" loading="lazy"><span class="cp-itembody"><span class="cp-badge">로켓배송</span><span class="cp-itemname">고급 드립백 커피 4종 선물 세트 + 쇼핑백</span><span class="cp-why">4종 드립백 선물 세트, 쇼핑백 포함</span><span class="cp-itemcta">쿠팡에서 보기 &rarr;</span></span></a>
+  </div>
+  <p class="cp-disc">로켓배송 · 가격·재고는 쿠팡에서 확인하세요. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+    <div class="closing-box">
+      <h3>정리</h3>
+      <p>커피 선물은 <strong>받는 사람이 추가 장비 없이 쓸 수 있는 형태</strong>가 실패가 적습니다. 커피를 잘 모르는 사람에게는 드립백, 장비가 있는 사람에게는 원두, 카페인을 줄이는 사람에게는 디카페인이 무난합니다.</p>
+      <p>포장과 제조일, 개별 포장 여부를 확인하고, 취향이 불확실하면 여러 종 세트를 고르세요.</p>
+    </div>
+    <p style="font-size:12px;color:#a08070;margin-top:24px">참고: 제품 구성과 유통기한은 판매 페이지 표기를 기준으로 확인하시기 바랍니다. 이 글의 가격대는 2026년 12월 3일 조회 시점의 표시가를 기준으로 한 범위입니다.</p>
+
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 원두를 선물하면 실패할까요?</strong><br/>받는 사람이 그라인더와 추출 도구를 갖추고 있다면 좋은 선물입니다. 장비가 없다면 분쇄 원두를 사도 드리퍼와 필터가 필요합니다. 확실하지 않다면 드립백이 안전합니다.</p>
+    <p><strong>Q. 드립백은 어떻게 보관하나요?</strong><br/>개별 포장 제품은 서늘하고 직사광선이 들지 않는 곳에 두고, 개봉한 것은 밀봉해 가능한 빨리 사용하세요. 냉장고는 습기와 냄새가 문제가 될 수 있습니다.</p>
+    <p><strong>Q. 커피를 마시지 않는 사람에게는 무엇이 좋을까요?</strong><br/>디카페인 제품이나 콜드브루 원액(우유에 타는 형태)이 부담이 적습니다. 다만 디카페인도 소량의 카페인이 남을 수 있으므로, 민감한 사람에게는 제품 표기를 확인해 알려 주세요.</p>
+    
+
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-03-handgrinder"><div class="rc-cat">☕ 홈카페 장비·구매 가이드</div><div class="rc-title">핸드그라인더 고르는 법 — 세라믹 버와 스틸 버, 입문용 4종 비교</div><div class="rc-date">2026. 12. 03</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-03-scale"><div class="rc-cat">☕ 홈카페 장비·구매 가이드</div><div class="rc-title">커피 저울 고르는 법 — 0.1g 정밀도·타이머·에스프레소 대응 비교</div><div class="rc-date">2026. 12. 03</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags"><span class="tag">#커피선물</span><span class="tag">#드립백</span><span class="tag">#원두선물</span><span class="tag">#콜드브루</span><span class="tag">#홈카페</span></div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul><li>커피 선물은 받는 사람의 장비에 맞춰 형태를 정합니다.</li><li>장비가 없는 사람에게는 드립백이 안전합니다.</li><li>제조일·개별 포장·쇼핑백을 확인하세요.</li><li>취향이 불확실하면 여러 종 세트가 낫습니다.</li></ul>
+    </div>
+
+  </div>
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+
+</body>
+</html>

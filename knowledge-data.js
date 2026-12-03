@@ -1,5 +1,29 @@
 export const knowledgeArticles = [
   {
+    id: 224, emoji: "☕", category: "홈카페 장비·구매 가이드",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "핸드그라인더 고르는 법 — 세라믹 버와 스틸 버, 입문용 4종 비교",
+    date: "2026.12.03",
+    summary: "핸드그라인더를 처음 고를 때 보는 기준을 정리했습니다. 세라믹 버와 스틸 버의 차이, 분쇄도 조절 단계, 용량과 무게, 관리법과 입문자가 자주 하는 실수를 담았습니다.",
+    link: "coffee-article-2026-12-03-handgrinder.html"
+  },
+  {
+    id: 223, emoji: "☕", category: "홈카페 장비·구매 가이드",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "커피 저울 고르는 법 — 0.1g 정밀도·타이머·에스프레소 대응 비교",
+    date: "2026.12.03",
+    summary: "커피 저울을 고를 때 보는 기준을 정리했습니다. 0.1g 정밀도와 최대 용량, 타이머와 자동 모드, 에스프레소 트레이에 들어가는 크기, 예산별 선택까지 담았습니다.",
+    link: "coffee-article-2026-12-03-scale.html"
+  },
+  {
+    id: 222, emoji: "🎁", category: "커피 선물·구매 가이드",
+    categoryColor: { bg: "#fce7f3", text: "#9d174d" },
+    title: "커피 선물 추천 — 드립백·원두·더치커피, 받는 사람에 맞추는 기준",
+    date: "2026.12.03",
+    summary: "커피 선물은 받는 사람의 장비와 취향에 따라 형태를 고르는 것이 핵심입니다. 드립백·원두·콜드브루의 차이, 받는 사람별 선택, 포장과 유통기한, 예산대별 구성까지 정리했습니다.",
+    link: "coffee-article-2026-12-03-gift.html"
+  },
+  {
     id: 221, emoji: "🏪", category: "카페 창업 & 운영 실전",
     categoryColor: { bg: "#fee2e2", text: "#991b1b" },
     title: "머신 백플러시 하는법 — 세정제 사용 순서와 청소 주기",
