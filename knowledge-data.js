@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 225, emoji: "☕", category: "커피 품종 & 가공법",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "티피카 부르봉 뜻 — 두 품종의 계통과 수확량, 맛 특징",
+    date: "2026.12.04",
+    summary: "원두 포장지에서 자주 보는 티피카와 부르봉은 오늘날 많은 아라비카 품종의 뿌리가 되는 두 계통입니다. 이 글은 두 품종이 어떻게 퍼졌는지, 재배와 맛에서 무엇이 다른지, 포장지에서 어떻게 읽는지를 정리합니다.",
+    link: "coffee-article-2026-12-04.html"
+  },
+  {
     id: 224, emoji: "☕", category: "홈카페 장비·구매 가이드",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "핸드그라인더 고르는 법 — 세라믹 버와 스틸 버, 입문용 4종 비교",
