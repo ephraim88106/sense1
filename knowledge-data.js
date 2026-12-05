@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 226, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "콜드브루 비율 가이드 — 침출 시간과 희석 농도",
+    date: "2026.12.05",
+    summary: "콜드브루는 뜨거운 물 대신 찬물이나 상온의 물로 오래 우려내는 침출식 추출입니다. 기구가 없어도 병 하나로 만들 수 있지만, 비율과 시간, 분쇄도를 어떻게 잡느냐에 따라 맛이 밍밍해지기도, 떫어지기도 합니다. 이 글은 처음 만드는 분을 위해 기준값과 조절 방법을 정리합니다.",
+    link: "coffee-article-2026-12-05.html"
+  },
+  {
     id: 225, emoji: "☕", category: "커피 품종 & 가공법",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "티피카 부르봉 뜻 — 두 품종의 계통과 수확량, 맛 특징",
