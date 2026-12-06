@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>카페모카 뜻 — 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성 | 바리스타 스페셜티</title>
+  <meta name="description" content="카페모카 뜻과 만드는 방법을 정리했습니다. 에스프레소 샷과 초콜릿 소스·파우더 양, 스팀 우유 비율, 넣는 순서와 라떼와의 차이, 너무 달거나 밍밍할 때 조절하는 법까지 담았습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-06">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="카페모카 뜻 — 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성 | 바리스타 스페셜티">
+<meta property="og:description" content="카페모카 뜻과 만드는 방법을 정리했습니다. 에스프레소 샷과 초콜릿 소스·파우더 양, 스팀 우유 비율, 넣는 순서와 라떼와의 차이, 너무 달거나 밍밍할 때 조절하는 법까지 담았습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-06">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-06T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-06T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-06#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-06", "headline": "카페모카 뜻 — 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성 | 바리스타 스페셜티", "description": "카페모카 뜻과 만드는 방법을 정리했습니다. 에스프레소 샷과 초콜릿 소스·파우더 양, 스팀 우유 비율, 넣는 순서와 라떼와의 차이, 너무 달거나 밍밍할 때 조절하는 법까지 담았습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">🍫 메뉴</span><span class="badge">카페모카</span><span class="badge">초콜릿 음료</span></div>
+    <h1>카페모카 뜻<br/>— 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성</h1>
+    <p class="subtitle"><strong>에스프레소 1~2샷에 초콜릿 소스 15~30g을 먼저 섞고, 스팀 우유 150~200ml를 부어 완성합니다.</strong> 라떼에 초콜릿을 더한 구성이라 우유 양은 라떼와 비슷하게 시작하면 됩니다.</p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 6일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 6분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+    <div class="hook"><p>카페모카는 <strong>에스프레소와 스팀 우유에 초콜릿을 더한 음료</strong>입니다. 구성이 단순해 보이지만 초콜릿을 언제 넣는지, 샷 양에 비해 소스를 얼마나 쓰는지에 따라 쓴맛이 묻히기도 하고 지나치게 달아지기도 합니다. 이 글에서는 가정과 카페에서 모두 쓸 수 있는 기준 비율과 만드는 순서를 정리합니다.</p></div>
+
+    <h2 class="section-title">1. 카페모카란 무엇인가</h2>
+    <p><strong>카페모카(Caffè Mocha)</strong>는 에스프레소, 스팀 우유, 초콜릿 소스 또는 코코아 파우더로 만드는 음료이며, 흔히 <strong>초콜릿이 들어간 카페라떼</strong>로 설명합니다. 이름은 예멘의 항구 도시 모카(Mokha)에서 유래한 것으로 알려져 있습니다. 과거 유럽에서는 아라비아에서 들여온 커피를 &lsquo;모카&rsquo;라고 불렀고, 이후 커피와 초콜릿 풍미를 함께 가리키는 말로 쓰이게 되었다고 설명합니다. 다만 음료 자체의 기원을 확실히 밝힌 자료는 많지 않습니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>구분</th><th>카페모카</th><th>카페라떼</th><th>핫초코</th></tr></thead>
+      <tbody>
+        <tr><td>에스프레소</td><td class="em">들어감</td><td>들어감</td><td>없음</td></tr>
+        <tr><td>초콜릿</td><td class="em">소스·파우더</td><td>없음</td><td>주재료</td></tr>
+        <tr><td>맛 경향</td><td>쓴맛과 단맛이 함께 느껴짐</td><td>우유의 고소함 중심</td><td>달고 부드러움</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-title">2. 기본 비율 — 샷·소스·우유</h2>
+    <p>자료마다 수치가 조금씩 다르지만, 흔히 <strong>에스프레소 : 스팀 우유 = 1 : 2</strong> 안팎에서 시작합니다. 우유 양 자체는 라떼와 비슷하고, 거기에 초콜릿 15~30g을 더하는 구성입니다. 아래는 컵 크기별 출발점입니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>컵 크기</th><th>에스프레소</th><th>초콜릿 소스</th><th>스팀 우유</th></tr></thead>
+      <tbody>
+        <tr><td>작은 컵 (약 240ml)</td><td class="em">1샷 (약 30ml)</td><td>약 15~20g</td><td>약 150ml</td></tr>
+        <tr><td>보통 컵 (약 350ml)</td><td class="em">2샷 (약 60ml)</td><td>약 25~30g</td><td>약 200ml</td></tr>
+      </tbody>
+    </table>
+    <p>소스 대신 코코아 파우더를 쓸 때는 <strong>파우더 10~15g에 설탕을 더하거나 가당 파우더</strong>를 써서 맞춥니다. 처음에는 소스를 조금 적게 시작하고 맛을 보며 늘리는 편이 실패가 적습니다.</p>
+
+    <h2 class="section-title">3. 만드는 순서</h2>
+    <div class="tip-box">
+      <div class="tip-title">기본 레시피 (보통 컵 기준)</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>소스 담기</strong> — 컵 바닥에 초콜릿 소스 25~30g을 먼저 넣습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>샷 내리기</strong> — 에스프레소 2샷을 소스 위로 바로 받아 뜨거울 때 저어 줍니다. 열이 있어야 소스가 잘 풀립니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>우유 스팀</strong> — 우유 약 200ml를 60~65℃ 정도로 데웁니다. 거품은 라떼보다 약간 얇게 만들어도 좋습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>붓기</strong> — 풀어 둔 초콜릿 에스프레소 위에 스팀 우유를 천천히 붓습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">5</div><div class="tip-text"><strong>마무리</strong> — 취향에 따라 휘핑크림이나 초콜릿 소스를 올립니다.</div></div>
+    </div>
+
+    <h2 class="section-title">4. 소스와 파우더, 무엇이 다를까</h2>
+    <table class="compare-table">
+      <thead><tr><th>종류</th><th>장점</th><th>주의할 점</th></tr></thead>
+      <tbody>
+        <tr><td>초콜릿 소스</td><td class="em">바로 잘 섞이고 양 재기 쉬움</td><td>제품마다 당도가 크게 달라 양을 조절해야 함</td></tr>
+        <tr><td>코코아 파우더</td><td>단맛을 직접 조절 가능</td><td>뭉치기 쉬워 뜨거운 샷에 먼저 풀어야 함</td></tr>
+        <tr><td>초콜릿 시럽</td><td>아이스 음료에도 잘 풀림</td><td>묽어 초콜릿 맛이 약할 수 있음</td></tr>
+      </tbody>
+    </table>
+    <p>제품의 당도와 농도가 모두 다르므로, 같은 레시피라도 <strong>쓰는 제품으로 한 번 맛을 보고 양을 정하는 것</strong>이 가장 정확합니다.</p>
+
+    <h2 class="section-title">5. 맛이 안 맞을 때 조절하는 법</h2>
+    <div class="tip-box">
+      <div class="tip-title">증상별 조절</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>너무 달다면</strong> — 소스를 줄이거나 샷을 진하게(리스트레또 쪽) 내려 쓴맛을 보강합니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>커피 맛이 안 느껴진다면</strong> — 1샷을 2샷으로 늘리거나, 배전도가 중강배전인 원두로 바꿔 봅니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>바닥에 소스가 가라앉는다면</strong> — 샷이 뜨거울 때 충분히 저은 뒤 우유를 붓습니다.</div></div>
+    </div>
+
+    <h2 class="section-title">6. 아이스 카페모카로 만들 때</h2>
+    <p>아이스는 얼음이 녹으며 묽어지므로 <strong>소스를 핫보다 약 10~20% 많이</strong> 쓰는 편입니다. 컵에 소스와 뜨거운 샷을 먼저 섞어 녹인 뒤, 차가운 우유와 얼음을 순서대로 넣습니다. 얼음 위에 바로 소스를 올리면 뭉쳐서 풀리지 않으니 피하세요.</p>
+
+    <h2 class="section-title">7. KCA 시험 대비 포인트</h2>
+    <p>음료 구성 문제에서는 카페모카를 <strong>에스프레소 + 스팀 우유 + 초콜릿</strong>의 조합으로 묻는 경우가 있습니다. 카페라떼, 카푸치노와 구성 요소를 비교해 정리해 두면 도움이 됩니다. 구체적인 배합은 협회·교재마다 다를 수 있으니 응시하는 곳의 기준을 확인하세요.</p>
+
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 카페모카와 카페라떼는 어떻게 다른가요?</strong><br/>모카는 라떼에 초콜릿을 더한 음료입니다. 우유 양은 비슷하지만 초콜릿 때문에 달고 진한 맛이 납니다.</p>
+    <p><strong>Q. 초콜릿 소스 대신 초콜릿을 녹여 써도 되나요?</strong><br/>가능합니다. 다진 초콜릿을 뜨거운 샷에 녹이면 더 진한 맛이 나지만, 당도가 제품마다 달라 양은 맛을 보며 정하세요.</p>
+    <p><strong>Q. 캐러멜 마키아토나 화이트모카와는 무엇이 다른가요?</strong><br/>화이트모카는 화이트초콜릿을 쓰는 변형이고, 캐러멜 마키아토는 캐러멜 시럽과 샷을 얹는 방식이 다른 별도의 메뉴입니다.</p>
+    <p><strong>Q. 샷을 몇 개 넣는 것이 좋나요?</strong><br/>보통 컵 기준 2샷이 흔하지만, 초콜릿 맛을 중심에 두고 싶다면 1샷도 무방합니다.</p>
+
+    
+
+
+
+
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-card-wrap{margin:36px 0 0;padding:0}
+.cp-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e8d8c8;border-left:4px solid #c8860a;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-card .cp-img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#f4ece4;flex:0 0 96px}
+.cp-body{display:block;min-width:0}
+.cp-label{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#c8860a;margin-bottom:4px}
+.cp-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:700;line-height:1.4;color:#2c1810;margin-bottom:5px}
+.cp-desc{display:block;font-size:12.5px;color:#6b5a50;line-height:1.55;margin-bottom:7px}
+.cp-cta{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:#2c1810;padding:4px 12px;border-radius:20px}
+.cp-disc{margin:8px 0 0;font-size:11px;line-height:1.5;color:#a08070}
+@media (max-width:520px){.cp-card{flex-direction:column;align-items:flex-start}.cp-card .cp-img{width:72px;height:72px}}
+</style>
+<div class="cp-card-wrap">
+  <a class="cp-card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9706030846&amp;itemId=29037599328&amp;vendorItemId=96035271033&amp;traceid=V0-153-3ddc017d9da00d09&amp;requestid=20261201084314079277228515&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=8" target="_blank" rel="nofollow sponsored noopener">
+    <img class="cp-img" src="https://ads-partners.coupang.com/image1/i-jLeZVJnu8HsxSPi42VJcJf-_hkDzqWIvgFE9twgf8EceIEqneA18AXrgUfmvKg26_qNIl-h1Nk9y-Dpmu9Hzq80mCgpVfStMaIPjt6JmR2LlQi7dx1pqz77ZH8CAXAw4tYRbjXok8MMgzb25kVovCylcVbV8Rg37dtiGpX8MjBLv-L7FMF3CB9olgzYAEW4xXngV9j9ckh34d2tJwpeaFUlzpdn4CS_P5F0Dv5YHCS_xpiV0Q0_Cp2Fplxr_2rBdX6IN50OxUUgVg5tMmpPMnLDPRn2Wzm65v1BJMZQd0KBfFxuuPQCiw524dpVg8umnMZ8kdz0551RqzcwEtfnEvWbLGSJpj56BxWmPu1xm8nwHvQfM2OlzBhBbCvPf2cCWL03b3_dbLvq6rNNLZuRDwaLBw9ouY7GZzJDzfNtgYG6rj6J0ow27W8nPE_CCPYlbdUf_WNHEN30ed_RrXfJs5fNT586OmqArTFbLFWz-8Xw_pgUYaijSCvQQ4g78tyNvOqTMegtlbro_xlA9o6OVEWNkbndH838iVBAuToTQCXqfE=" alt="제이커머스 홈카페 내열 도자기 라떼잔 세트 270ml 세라믹 바리스타" width="96" height="96" loading="lazy">
+    <span class="cp-body">
+      <span class="cp-label">☕ 잔 크기·비율 이야기와 함께</span>
+      <span class="cp-name">제이커머스 홈카페 내열 도자기 라떼잔 세트 270ml 세라믹 바리스타</span>
+      <span class="cp-desc">270ml 내열 도자기 잔. 글에서 비교한 잔 크기와 샷·우유 비율을 실제로 담아 확인해 보기 좋습니다.</span>
+      <span class="cp-cta">쿠팡에서 보기 &rarr;</span>
+    </span>
+  </a>
+  <p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡에서 확인하세요.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-04"><div class="rc-cat">☕ 커피 품종 & 가공법</div><div class="rc-title">티피카 부르봉 뜻 — 두 품종의 계통과 수확량, 맛 특징</div><div class="rc-date">2026. 12. 04</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-13"><div class="rc-cat">☕ 커피 품종 & 가공법</div><div class="rc-title">피베리 뜻 — 생기는 과정과 PB 등급 표기, 맛 특징과 가격이 높은 까닭</div><div class="rc-date">2026. 11. 13</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-06"><div class="rc-cat">☕ 커피 품종 & 가공법</div><div class="rc-title">자격증 종류 — 국내 협회 1·2급과 SCA 과정, 목적별 선택 요령</div><div class="rc-date">2026. 11. 06</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#카페모카</span>
+      <span class="tag">#초콜릿음료</span>
+      <span class="tag">#에스프레소음료</span>
+      <span class="tag">#바리스타</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>카페모카는 에스프레소·스팀 우유·초콜릿으로 만듭니다.</strong></li>
+        <li><strong>샷 1~2개에 소스 15~30g, 우유 150~200ml에서 시작합니다.</strong></li>
+        <li><strong>소스는 뜨거운 샷에 먼저 풀고 우유를 붓습니다.</strong></li>
+        <li><strong>달면 소스를 줄이고, 커피 맛이 약하면 샷을 늘립니다.</strong></li>
+      </ul>
+    </div>
+
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>

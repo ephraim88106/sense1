@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 227, emoji: "☕", category: "커피 품종 & 가공법",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "카페모카 뜻 — 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성",
+    date: "2026.12.06",
+    summary: "카페모카는 에스프레소와 스팀 우유에 초콜릿을 더한 음료입니다. 구성이 단순해 보이지만 초콜릿을 언제 넣는지, 샷 양에 비해 소스를 얼마나 쓰는지에 따라 쓴맛이 묻히기도 하고 지나치게 달아지기도 합니다. 이 글에서는 가정과 카페에서 모두 쓸 수 있는 기준 비율과 만드는 순서를 정리합니다.",
+    link: "coffee-article-2026-12-06.html"
+  },
+  {
     id: 226, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "콜드브루 비율 가이드 — 침출 시간과 희석 농도",
