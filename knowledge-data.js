@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 228, emoji: "🔥", category: "로스팅 & 원두 과학",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "볶은 날짜 확인법 — 포장지 표기 읽는 법과 신선한 봉지 고르기",
+    date: "2026.12.07",
+    summary: "원두 포장지에서 가장 먼저 봐야 할 것은 유통기한이 아니라 로스팅(볶은) 날짜입니다. 유통기한이 1년 가까이 남아 있어도 볶은 지 오래된 원두는 향이 많이 빠져 있을 수 있습니다. 이 글에서는 포장지 표기를 읽는 법과, 날짜를 기준으로 원두를 고르는 요령을 정리합니다.",
+    link: "coffee-article-2026-12-07.html"
+  },
+  {
     id: 227, emoji: "☕", category: "커피 품종 & 가공법",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "카페모카 뜻 — 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성",
