@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>더블샷 뜻 — 싱글샷과 가루 양·추출량, 카페인 함량과 샷 추가 비용 | 바리스타 스페셜티</title>
+  <meta name="description" content="에스프레소 싱글샷과 더블샷의 차이를 정리했습니다. 가루 양(도징)과 추출량 기준, 바스켓 크기, 카페인 양, 샷 수에 따른 음료 맛 차이와 주문할 때 고르는 요령, 자주 묻는 질문을 담았습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-08">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="더블샷 뜻 — 싱글샷과 가루 양·추출량, 카페인 함량과 샷 추가 비용 | 바리스타 스페셜티">
+<meta property="og:description" content="에스프레소 싱글샷과 더블샷의 차이를 정리했습니다. 가루 양(도징)과 추출량 기준, 바스켓 크기, 카페인 양, 샷 수에 따른 음료 맛 차이와 주문할 때 고르는 요령, 자주 묻는 질문을 담았습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-08">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-08T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-08T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-08#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-08", "headline": "더블샷 뜻 — 싱글샷과 가루 양·추출량, 카페인 함량과 샷 추가 비용 | 바리스타 스페셜티", "description": "에스프레소 싱글샷과 더블샷의 차이를 정리했습니다. 가루 양(도징)과 추출량 기준, 바스켓 크기, 카페인 양, 샷 수에 따른 음료 맛 차이와 주문할 때 고르는 요령, 자주 묻는 질문을 담았습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-08", "dateModified": "2026-12-08", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">☕ 에스프레소</span><span class="badge">샷 용량</span><span class="badge">주문 요령</span></div>
+    <h1>더블샷 뜻<br/>— 싱글샷과 가루 양·추출량, 카페인 함량과 샷 추가 비용</h1>
+    <p class="subtitle"><strong>더블샷은 싱글샷보다 가루와 추출량이 대략 두 배입니다.</strong> 맛의 농도 균형과 카페인 양이 달라지므로 음료에 맞춰 고르면 됩니다.</p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 8일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 6분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+    <div class="hook"><p>카페에서 &lsquo;샷 추가&rsquo;를 하거나 &lsquo;더블샷&rsquo;을 고를 때, 실제로 무엇이 두 배가 되는지 헷갈리기 쉽습니다. 싱글샷과 더블샷의 차이는 <strong>사용하는 가루의 양(도징량)과 추출되는 에스프레소의 양</strong>에 있습니다. 이 글에서는 두 방식의 기준과 맛 차이, 주문할 때 고르는 요령을 정리합니다.</p></div>
+
+    <h2 class="section-title">1. 싱글샷과 더블샷의 기본 기준</h2>
+    <p>에스프레소는 포터필터에 담은 가루에 뜨거운 물을 높은 압력으로 통과시켜 뽑습니다. 이때 사용하는 바스켓(필터 바구니)의 크기에 따라 싱글과 더블로 나뉩니다. 수치는 업체와 레시피마다 다르지만, 일반적으로 쓰는 대략적인 범위는 아래와 같습니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>구분</th><th>싱글샷</th><th>더블샷</th></tr></thead>
+      <tbody>
+        <tr><td>가루 양(도징)</td><td class="em">약 7~10g</td><td class="em">약 14~20g</td></tr>
+        <tr><td>추출량(액체)</td><td>약 25~35ml</td><td>약 50~70ml</td></tr>
+        <tr><td>추출 시간</td><td colspan="2">보통 25~30초 안팎으로 같게 맞춥니다</td></tr>
+      </tbody>
+    </table>
+    <p>핵심은 <strong>추출 시간은 거의 그대로이고 양만 두 배</strong>라는 점입니다. 더블샷은 단순히 싱글을 두 번 뽑은 것이 아니라, 큰 바스켓에 가루를 두 배 가까이 담아 한 번에 추출한 것입니다.</p>
+
+    <h2 class="section-title">2. 요즘은 더블샷이 기준인 이유</h2>
+    <p>많은 스페셜티 카페는 더블샷을 기본 단위로 삼습니다. 가루 양이 많으면 추출이 비교적 안정되고, 같은 조건을 반복해 재현하기 쉽다고 보기 때문입니다. 반대로 가루가 7g 안팎으로 적으면 템핑이나 분쇄도의 작은 차이가 추출 결과에 크게 드러날 수 있습니다. 다만 &lsquo;싱글 바스켓이 나쁘다&rsquo;는 뜻은 아니며, 매장 장비와 운영 방식에 따라 선택이 달라집니다.</p>
+
+    <div class="note-box">
+      <div class="note-label">참고</div>
+      국내 카페에서 &lsquo;1샷&rsquo;이라고 부르는 양은 매장마다 다릅니다. 더블 바스켓으로 뽑은 한 잔을 &lsquo;2샷&rsquo;으로 세는 곳도 있고, 한 잔을 &lsquo;1샷&rsquo;으로 세는 곳도 있습니다. 정확한 구성은 매장에 물어보는 것이 가장 확실합니다.
+    </div>
+
+    <h2 class="section-title">3. 샷 수에 따라 맛이 어떻게 달라질까</h2>
+    <p>같은 우유 양에 샷 수를 늘리면 커피 맛이 진해지고, 샷 수를 줄이면 우유 맛이 앞섭니다. 샷이 하나 늘 때마다 쓴맛과 단맛, 바디감이 함께 올라가므로 취향이 갈립니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>음료</th><th>일반적인 샷 구성</th><th>맛 경향</th></tr></thead>
+      <tbody>
+        <tr><td>아메리카노</td><td class="em">1~2샷 + 물</td><td>샷이 많을수록 진하고 쓴맛이 선명</td></tr>
+        <tr><td>카페라떼</td><td class="em">1~2샷 + 우유</td><td>샷이 적으면 부드럽고 고소함</td></tr>
+        <tr><td>카푸치노·플랫화이트</td><td class="em">2샷 중심</td><td>우유가 적어 커피 맛이 강한 편</td></tr>
+      </tbody>
+    </table>
+    <p>음료의 크기도 영향을 줍니다. 같은 1샷이라도 작은 컵과 큰 컵에서는 농도가 크게 다릅니다. 큰 사이즈에서 커피 맛이 싱겁게 느껴진다면 샷 추가가 해결책이 될 수 있습니다.</p>
+
+    <h2 class="section-title">4. 카페인 양은 얼마나 늘어날까</h2>
+    <p>에스프레소 한 잔(약 30ml)에 들어 있는 카페인은 대략 60~80mg 정도로 알려져 있으나, 원두 종류와 로스팅, 추출량에 따라 범위가 큽니다. 더블샷은 이 양이 대략 두 배가 된다고 보면 됩니다. 아래는 개념적인 비교입니다.</p>
+    <div class="data-highlight">
+      <div class="data-card"><span class="num">약 60~80mg</span><div class="label">싱글샷 1잔의 대략적 범위</div></div>
+      <div class="data-card"><span class="num">약 120~160mg</span><div class="label">더블샷 1잔의 대략적 범위</div></div>
+    </div>
+    <p>카페인 민감도는 사람마다 다르므로, 하루 섭취량은 식품 당국의 권고 기준을 참고해 조절하세요. 카페인을 줄이고 싶다면 샷 수를 줄이거나 디카페인 샷을 선택하는 방법이 있습니다.</p>
+
+    <h2 class="section-title">5. 주문할 때 고르는 요령</h2>
+    <div class="tip-box">
+      <div class="tip-title">상황별 선택</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>진한 맛을 원할 때</strong> — 아메리카노는 샷 추가, 라떼는 더블샷 옵션을 선택합니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>부드럽게 마실 때</strong> — 기본 샷 구성을 유지하고 우유나 물 양을 그대로 둡니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>카페인을 줄일 때</strong> — 샷을 하나 빼거나 디카페인으로 바꿔 달라고 요청합니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>구성이 헷갈릴 때</strong> — 기본 음료에 샷이 몇 개 들어가는지 먼저 물어봅니다.</div></div>
+    </div>
+
+    <h2 class="section-title">6. 집에서 샷을 늘릴 때 주의할 점</h2>
+    <p>가정용 머신에서 샷을 늘릴 때는 바스켓 크기를 먼저 확인합니다. 싱글 바스켓에 가루를 많이 담으면 물이 통과하기 어려워 추출이 막히거나 쓴맛이 강해질 수 있습니다. 더블샷은 더블 바스켓에 가루를 권장량만큼 담고, 같은 25~30초 안팎의 추출 시간을 목표로 분쇄도를 조절하는 것이 기본입니다. 바스켓에 적힌 권장 도징량이 있다면 그 범위를 기준으로 삼으세요.</p>
+
+    <h2 class="section-title">7. KCA 시험 대비 포인트</h2>
+    <p>실기와 이론 모두에서 에스프레소 추출의 기본 변수(도징량, 분쇄도, 추출 시간, 추출량)를 묻는 경우가 많습니다. 싱글과 더블의 차이를 가루 양과 추출량의 비례 관계로 정리해 두면 응용 문제에도 대응하기 쉽습니다. 구체적인 기준 수치는 응시 기관의 교재를 우선 확인하세요.</p>
+
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 더블샷은 싱글샷 두 번과 같은가요?</strong><br/>양은 비슷하지만 방식이 다릅니다. 더블샷은 큰 바스켓에 가루를 많이 담아 한 번에 추출하므로 맛과 안정성이 조금 다를 수 있습니다.</p>
+    <p><strong>Q. 샷을 추가하면 쓴맛이 강해지나요?</strong><br/>커피 비율이 높아져 전체적으로 진해지며, 쓴맛도 더 선명해질 수 있습니다. 취향에 맞게 조절하세요.</p>
+    <p><strong>Q. 더블샷이 항상 더 좋은가요?</strong><br/>그렇지 않습니다. 음료 크기와 취향에 따라 싱글 구성이 더 균형 잡힐 때도 있습니다.</p>
+    <p><strong>Q. 샷 추가 비용은 왜 매장마다 다른가요?</strong><br/>가루 사용량과 운영 정책이 다르기 때문입니다. 매장 안내를 확인하세요.</p>
+    <p><strong>Q. 집에서 싱글 바스켓만 있어도 괜찮나요?</strong><br/>충분히 가능합니다. 권장 도징량 안에서 시간과 분쇄도를 맞추는 것이 중요합니다.</p>
+
+
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-card-wrap{margin:36px 0 0;padding:0}
+.cp-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e8d8c8;border-left:4px solid #c8860a;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-card .cp-img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#f4ece4;flex:0 0 96px}
+.cp-body{display:block;min-width:0}
+.cp-label{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#c8860a;margin-bottom:4px}
+.cp-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:700;line-height:1.4;color:#2c1810;margin-bottom:5px}
+.cp-desc{display:block;font-size:12.5px;color:#6b5a50;line-height:1.55;margin-bottom:7px}
+.cp-cta{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:#2c1810;padding:4px 12px;border-radius:20px}
+.cp-disc{margin:8px 0 0;font-size:11px;line-height:1.5;color:#a08070}
+@media (max-width:520px){.cp-card{flex-direction:column;align-items:flex-start}.cp-card .cp-img{width:72px;height:72px}}
+</style>
+<div class="cp-card-wrap">
+  <a class="cp-card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=7939049994&amp;itemId=21860763700&amp;vendorItemId=92835869485&amp;traceid=V0-153-7e1859aca021126a&amp;clickBeacon=cd999060-ed17-11f1-8a8c-7cf9ff16342e%7E3&amp;requestid=20261201084311433277227741&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=4" target="_blank" rel="nofollow sponsored noopener">
+    <img class="cp-img" src="https://ads-partners.coupang.com/image1/n97VDfS5UWX6a_Ojn4VKlYRB6pi1HNyJY6NR-foHIBvGtJtnV9irrb9b2qveSx_-T7TSGxkNi2KUXaUD3NmS8RIEs_OeA_0zBWkr3fhhv5em-j1ojPUK1W4p4iqxtmp0XRyDbu7HCfif11S4OrFGBKTgVjQgpqc_1zmhxNAmQELIWjy5Ue7CebwJWtOwCGu4QxAqHEvzRdMMfVJErJUHi6fgOkI_EFFBhEYUzI2cpgyDQZ3lPwJW7U3-m-gdjQDqwdsLC-p6601hUjdYz8PiqOurstzTUX8_Lno47sbbUNRw1i2TXoG-ytVGfuoObKhIR4Tjuwiln6DmlBWkRsQjvaSLrWeRhTWfB98S1uJQW18KiitB2crjLXYY2N70nfkYBpAp-Qf_0S8L3B5O6yThNXkhQuk1nHFNkQe2Y6S-jlyGXGW9rfhIZXZ8nZZeJJbYV8XZwKxPYKkmzzofNPkVDFQT1Np6EpQWS2tDfxAuoHG25aV7__IH2I-YBmG61cM517myX3aTSA==" alt="빈플랜트 에스프레소 커피저울, 실버, BP-CS01" width="96" height="96" loading="lazy">
+    <span class="cp-body">
+      <span class="cp-label">⚖️ 비율·시간을 숫자로 맞추려면</span>
+      <span class="cp-name">빈플랜트 에스프레소 커피저울, 실버, BP-CS01</span>
+      <span class="cp-desc">가루 무게와 받아낸 양을 재는 커피저울. 글의 샷 비율·수율 계산을 실제로 맞춰볼 때 기준이 됩니다.</span>
+      <span class="cp-cta">쿠팡에서 보기 &rarr;</span>
+    </span>
+  </a>
+  <p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡에서 확인하세요.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-05"><div class="rc-cat">☕ 추출 기법 심층 가이드</div><div class="rc-title">콜드브루 비율 가이드 — 침출 시간과 희석 농도</div><div class="rc-date">2026. 12. 05</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-01"><div class="rc-cat">☕ 추출 기법 심층 가이드</div><div class="rc-title">하리오 V60 드립 하는법 — 물 양과 온도, 뜸 들이는 시간과 분쇄도</div><div class="rc-date">2026. 12. 01</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-29"><div class="rc-cat">☕ 추출 기법 심층 가이드</div><div class="rc-title">아이스 라떼 비율 — 샷 양과 얼음 양, 싱거워지는 이유와 해결법</div><div class="rc-date">2026. 11. 29</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#에스프레소</span>
+      <span class="tag">#더블샷</span>
+      <span class="tag">#싱글샷</span>
+      <span class="tag">#바리스타</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>더블샷은 가루와 추출량이 싱글샷의 대략 두 배이며 추출 시간은 비슷합니다.</strong></li>
+        <li><strong>샷 수가 늘면 맛이 진해지고 카페인도 대략 비례해 늘어납니다.</strong></li>
+        <li><strong>매장마다 &lsquo;1샷&rsquo; 기준이 다르니 주문 전에 확인합니다.</strong></li>
+        <li><strong>집에서는 바스켓 권장 도징량과 25~30초 추출을 기준으로 삼습니다.</strong></li>
+      </ul>
+    </div>
+
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>

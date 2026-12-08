@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 229, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "더블샷 뜻 — 싱글샷과 가루 양·추출량, 카페인 함량과 샷 추가 비용",
+    date: "2026.12.08",
+    summary: "카페에서 &lsquo;샷 추가&rsquo;를 하거나 &lsquo;더블샷&rsquo;을 고를 때, 실제로 무엇이 두 배가 되는지 헷갈리기 쉽습니다. 싱글샷과 더블샷의 차이는 사용하는 가루의 양(도징량)과 추출되는 에스프레소의 양에 있습니다. 이 글에서는 두 방식의 기준과 맛 차이, 주문할 때 고르는 요령을 정리합니다.",
+    link: "coffee-article-2026-12-08.html"
+  },
+  {
     id: 228, emoji: "🔥", category: "로스팅 & 원두 과학",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "볶은 날짜 확인법 — 포장지 표기 읽는 법과 신선한 봉지 고르기",
