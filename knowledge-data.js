@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 230, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "브루 레시오 뜻 — 1:2 비율의 의미와 가루 양별 추출량 계산법",
+    date: "2026.12.09",
+    summary: "에스프레소 레시피를 찾아보면 &lsquo;18g 투입, 36g 추출, 1:2&rsquo; 같은 표기를 자주 만납니다. 이 숫자가 브루 레시오(brew ratio)입니다. 가루를 얼마나 넣고 결과물을 얼마나 받을지 정하는 가장 기본적인 설계도이며, 맛이 너무 진하거나 싱거울 때 어디부터 손댈지 알려 주는 기준이 됩니다. 이 글에서는 뜻과 계산법, 비율별 맛 경향을 정리합니다.",
+    link: "coffee-article-2026-12-09.html"
+  },
+  {
     id: 229, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "더블샷 뜻 — 싱글샷과 가루 양·추출량, 카페인 함량과 샷 추가 비용",
