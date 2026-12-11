@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 231, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "칼리타 웨이브 내리는 법 — 준비물과 필터 적시는 순서, 뜸 들이기 시간",
+    date: "2026.12.11",
+    summary: "하리오 V60으로 드립을 시작했다가 &lsquo;붓는 속도에 따라 맛이 너무 달라진다&rsquo;는 느낌을 받았다면 칼리타 웨이브가 대안이 될 수 있습니다. 평평한 바닥과 물결 모양 필터 덕분에 추출이 비교적 안정적으로 이어지는 드리퍼로 알려져 있습니다. 이 글에서는 185 사이즈 기준의 가루 양, 물 양, 온도, 붓는 순서와 하리오와의 차이를 정리합니다.",
+    link: "coffee-article-2026-12-11.html"
+  },
+  {
     id: 230, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "브루 레시오 뜻 — 1:2 비율의 의미와 가루 양별 추출량 계산법",
