@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 232, emoji: "☕", category: "커피 품종 & 가공법",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "코나 블렌드 뜻 — 코나 함량 10% 규정과 100% 코나 표기법",
+    date: "2026.12.13",
+    summary: "카페나 마트에서 &lsquo;코나 블렌드&rsquo;라는 이름의 원두를 보고 &lsquo;코나 원두 맞나?&rsquo; 하고 의아했던 적이 있다면 정상적인 의문입니다. 이 표기는 코나 원두가 10% 이상 들어 있다는 뜻일 뿐, 전부 코나라는 뜻은 아닙니다. 이 글에서는 코나 블렌드의 뜻과 표기 규정, 포장지에서 확인할 항목을 정리합니다.",
+    link: "coffee-article-2026-12-13.html"
+  },
+  {
     id: 231, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "칼리타 웨이브 내리는 법 — 준비물과 필터 적시는 순서, 뜸 들이기 시간",
