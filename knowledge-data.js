@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 233, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "그라인더 날 교체 시기 — 마모 신호와 청소로 먼저 확인할 점",
+    date: "2026.12.14",
+    summary: "같은 원두, 같은 분쇄도 눈금인데 샷 시간이 들쑥날쑥하거나 예전보다 눈금을 계속 곱게 돌리게 된다면 그라인더 날(버)을 의심해 볼 때입니다. 다만 같은 증상이 찌꺼기와 오일이 쌓인 것만으로도 생길 수 있어, 교체 전에 확인할 순서를 함께 정리합니다.",
+    link: "coffee-article-2026-12-14.html"
+  },
+  {
     id: 232, emoji: "☕", category: "커피 품종 & 가공법",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "코나 블렌드 뜻 — 코나 함량 10% 규정과 100% 코나 표기법",
