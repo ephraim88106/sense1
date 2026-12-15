@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 234, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "그라인더 눈금 뜻 — 숫자가 클수록 굵은지와 모델별 읽는 법",
+    date: "2026.12.15",
+    summary: "같은 원두로도 분쇄도에 따라 신맛이 튀기도 하고 쓴맛이 남기도 합니다. 굵게 갈면 물이 빨리 지나가 덜 추출되고, 곱게 갈면 오래 머물러 더 추출됩니다. 방식별 굵기 기준과 맛을 보며 조절하는 순서를 정리했습니다.",
+    link: "coffee-article-2026-12-15.html"
+  },
+  {
     id: 233, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "그라인더 날 교체 시기 — 마모 신호와 청소로 먼저 확인할 점",
