@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>에스프레소토닉 하는법 — 토닉워터 비율과 얼음 넣는 차례 | 바리스타 스페셜티</title>
+  <meta name="description" content="에스프레소토닉 하는법을 정리했습니다. 에스프레소와 토닉워터의 1:3 기본 비율, 얼음과 붓는 순서, 맛이 어긋날 때 조절하는 방법, 자주 묻는 질문을 담았습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-16">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="에스프레소토닉 하는법 — 토닉워터 비율과 얼음 넣는 차례 | 바리스타 스페셜티">
+<meta property="og:description" content="에스프레소토닉 하는법을 정리했습니다. 에스프레소와 토닉워터의 1:3 기본 비율, 얼음과 붓는 순서, 맛이 어긋날 때 조절하는 방법, 자주 묻는 질문을 담았습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-16">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-16T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-16T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-16#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-16", "headline": "에스프레소토닉 하는법 — 토닉워터 비율과 얼음 넣는 차례 | 바리스타 스페셜티", "description": "에스프레소토닉 하는법을 정리했습니다. 에스프레소와 토닉워터의 1:3 기본 비율, 얼음과 붓는 순서, 맛이 어긋날 때 조절하는 방법, 자주 묻는 질문을 담았습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">🥤 음료 레시피</span><span class="badge">에스프레소</span><span class="badge">토닉워터</span></div>
+    <h1>에스프레소토닉 하는법<br/>— 토닉워터 비율과 얼음 넣는 차례</h1>
+    <p class="subtitle"><strong>에스프레소와 토닉워터 두 재료로 만드는 탄산 음료의 기본 비율과 순서입니다.</strong></p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 16일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 5분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+    <div class="hook"><p>에스프레소 토닉은 <strong>토닉워터 위에 에스프레소를 얹어 마시는 탄산 커피 음료</strong>입니다. 재료는 단 두 가지지만 비율과 붓는 순서에 따라 맛 차이가 큽니다. 기본 비율과 만드는 순서, 맛을 맞추는 요령을 정리했습니다.</p></div>
+
+    <h2 class="section-title">1. 에스프레소 토닉이란</h2>
+    <p>에스프레소 토닉은 차가운 토닉워터에 에스프레소를 부어 만드는 음료입니다. 토닉워터 특유의 쌉싸름한 맛과 탄산이 에스프레소의 산미·단맛과 만나 상큼한 맛을 냅니다. 여름철 카페 메뉴로 자주 쓰이지만 재료가 단순해 집에서도 쉽게 만들 수 있습니다.</p>
+    <p>토닉워터에는 키니네(퀴닌) 성분의 쓴맛과 당분이 들어 있고 제품마다 맛이 다릅니다. 같은 에스프레소라도 어떤 토닉워터를 쓰느냐에 따라 결과가 달라지므로, 처음에는 한 가지 제품으로 비율부터 맞춰 보는 편이 좋습니다.</p>
+
+    <h2 class="section-title">2. 기본 비율과 재료</h2>
+    <p>여러 레시피에서 공통으로 제시하는 출발점은 <strong>에스프레소 1 : 토닉워터 약 3</strong>이고, 취향에 따라 1:2에서 1:4 사이에서 조절합니다. 아래는 대략의 예시이며 잔 크기와 얼음 양에 따라 달라집니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>구성</th><th>에스프레소</th><th>토닉워터</th><th>얼음</th></tr></thead>
+      <tbody>
+        <tr><td>싱글샷 (가볍게)</td><td class="em">약 30ml</td><td>약 90~120ml</td><td>잔의 절반 이상</td></tr>
+        <tr><td>더블샷 (표준)</td><td class="em">약 60ml</td><td>약 150~180ml</td><td>잔의 절반 이상</td></tr>
+      </tbody>
+    </table>
+    <p>토닉워터를 너무 많이 넣으면 커피 맛이 묻히고, 너무 적으면 탄산감이 약해집니다. 에스프레소 맛이 사라지면 토닉워터를 줄이거나 샷을 진하게 뽑아 균형을 맞춥니다.</p>
+
+    <div class="tip-box">
+      <div class="tip-title">만드는 순서</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>잔에 얼음을 가득 채웁니다.</strong> 얼음이 많을수록 뜨거운 에스프레소가 닿아도 덜 녹습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>차가운 토닉워터를 먼저 붓습니다.</strong> 잔 벽을 따라 천천히 부어 탄산이 날아가는 것을 줄입니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>에스프레소를 마지막에 천천히 얹습니다.</strong> 바 스푼 등에 대고 부으면 층이 비교적 유지됩니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>세게 젓지 않습니다.</strong> 많이 저으면 탄산이 빨리 빠지므로 한두 번만 가볍게 섞습니다.</div></div>
+    </div>
+
+    <h2 class="section-title">3. 어떤 에스프레소가 어울릴까</h2>
+    <p>에스프레소 토닉에서는 산미와 과일 향이 있는 원두가 잘 어울린다고 알려져 있습니다. 쓴맛이 강한 강배전 원두는 토닉워터의 쓴맛과 겹쳐 맛이 거칠어질 수 있습니다. 반대로 밝은 산미를 가진 중약배전 원두는 토닉워터의 단맛과 탄산 속에서 맛이 살아납니다. 정답은 아니므로 가지고 있는 원두로 비교해 보시기 바랍니다.</p>
+
+    <h2 class="section-title">4. 토닉워터 고르는 요령</h2>
+    <p>토닉워터는 제품마다 단맛·쓴맛·탄산의 세기가 다릅니다. 성분표에서 당 함량을 확인하고, 처음에는 쓴맛이 너무 강하지 않은 제품부터 시작하면 실패가 적습니다. 개봉한 지 오래된 토닉워터는 탄산이 빠져 맛이 밋밋해지므로 새로 딴 차가운 제품을 씁니다. 무가당 제품은 단맛이 약해 커피의 쓴맛이 도드라질 수 있습니다.</p>
+
+    <h2 class="section-title">5. 맛이 어긋날 때 조절하는 방법</h2>
+    <table class="compare-table">
+      <thead><tr><th>증상</th><th>흔한 원인</th><th>조절 방법</th></tr></thead>
+      <tbody>
+        <tr><td>커피 맛이 안 느껴짐</td><td class="em">토닉워터 과다</td><td>토닉워터를 줄이거나 샷을 늘림</td></tr>
+        <tr><td>쓴맛이 강함</td><td>강배전 원두·과추출</td><td>중약배전 원두로 바꾸거나 샷을 덜 곱게 추출</td></tr>
+        <tr><td>밍밍하고 탄산이 약함</td><td>얼음이 녹음·오래된 토닉워터</td><td>얼음을 더 채우고 새 토닉워터 사용</td></tr>
+        <tr><td>너무 달고 무거움</td><td>당이 높은 토닉워터</td><td>당 함량이 낮은 제품 선택</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="section-title">6. 머신이 없을 때 대안</h2>
+    <p>에스프레소 머신이 없다면 모카포트로 진하게 내린 커피나 콜드브루 원액을 쓰기도 합니다. 콜드브루는 에스프레소보다 농도가 낮으므로 원액 비율을 높여야 맛이 묻히지 않습니다. 이 경우 맛이 에스프레소 토닉과 완전히 같지는 않다는 점은 알아 두시기 바랍니다.</p>
+
+    <h2 class="section-title">7. 카페 운영·시험 관점 포인트</h2>
+    <p>카페에서는 샷 추출 시간 차이로 맛이 흔들리지 않도록 샷 양을 고정하고, 토닉워터는 냉장 보관해 사용합니다. 주문이 몰릴 때는 얼음과 토닉워터를 미리 담은 잔에 샷만 올리는 방식으로 속도를 맞춥니다. 자격시험에서는 이 음료 자체보다 에스프레소 추출과 비율 개념이 중요하므로 샷 추출 기준을 함께 복습하시기 바랍니다.</p>
+
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 에스프레소 토닉 비율은 어떻게 하나요?</strong><br/>에스프레소 1에 토닉워터 3 정도가 출발점이며, 취향에 따라 1:2~1:4 사이에서 조절합니다.</p>
+    <p><strong>Q. 토닉워터와 에스프레소 중 무엇을 먼저 붓나요?</strong><br/>얼음과 토닉워터를 먼저 담고 에스프레소를 마지막에 천천히 부으면 탄산이 덜 빠집니다.</p>
+    <p><strong>Q. 뜨거운 에스프레소를 바로 부어도 되나요?</strong><br/>가능하지만 얼음이 많이 녹을 수 있습니다. 얼음을 충분히 채우거나 샷을 잠시 식힌 뒤 붓는 방법이 있습니다.</p>
+    <p><strong>Q. 어떤 원두가 어울리나요?</strong><br/>산미와 과일 향이 있는 중약배전 원두가 잘 어울린다고 알려져 있으나 취향 차이가 큽니다.</p>
+    <p><strong>Q. 탄산수로 대신해도 되나요?</strong><br/>탄산수는 쓴맛과 단맛이 없어 토닉워터와 맛이 다릅니다. 그 경우 에스프레소 탄산이라고 부르는 별도 음료에 가깝습니다.</p>
+
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-card-wrap{margin:36px 0 0;padding:0}
+.cp-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e8d8c8;border-left:4px solid #c8860a;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-card .cp-img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#f4ece4;flex:0 0 96px}
+.cp-body{display:block;min-width:0}
+.cp-label{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#c8860a;margin-bottom:4px}
+.cp-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:700;line-height:1.4;color:#2c1810;margin-bottom:5px}
+.cp-desc{display:block;font-size:12.5px;color:#6b5a50;line-height:1.55;margin-bottom:7px}
+.cp-cta{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:#2c1810;padding:4px 12px;border-radius:20px}
+.cp-disc{margin:8px 0 0;font-size:11px;line-height:1.5;color:#a08070}
+@media (max-width:520px){.cp-card{flex-direction:column;align-items:flex-start}.cp-card .cp-img{width:72px;height:72px}}
+</style>
+<div class="cp-card-wrap">
+  <a class="cp-card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=8755487246&amp;itemId=25454752493&amp;vendorItemId=91836131300&amp;traceid=V0-153-f4069febed38dc53&amp;clickBeacon=c9335010-ed17-11f1-b213-204ec45cb60d%7E3&amp;requestid=20261201084303994014522850&amp;token=31850C%7CMIXED&amp;pt=1&amp;slot=5" target="_blank" rel="nofollow sponsored noopener">
+    <img class="cp-img" src="https://ads-partners.coupang.com/image1/HtDQqPGgdSa_ewEdHoJcchANJIx5vwGSM9WABHmRojoiFTButX9_a86FOiRUPDLi-6wDhd8pGZb0V-Dg33cd9NalrzzrFyQoNyVnzkp3S_wOAmh28jqCeDgmr5gvW2HNWOdGtoPW2vy8q6PIX8QCQaZyyTivzzq-PSE0y8dxdPKSnB3RF6cNjenSBRmPvp7jeAitG_lNLJ_IiYS8PcGrB-KS_tnbQPICz7uAv7ftRwd5jGzldYMpkPgK9h6LqmiGcoYmyP8ALN7-W05N1CcBfvnNAtqSyI07c7SmsX9eTL6kJD-_XnmpgvwMZbNqRPIsZ8W5QZBhJKgivjHmYmdo-QGlRx65gX95YSfZfxlBQfwXITKUeSESjMzaPgrG05OIYenJDpzx9ZGzfi-mjyvlhVR5i5ABjtr1iKRrc1rnFPgbCtZqYE8dv0yfpgvHBgipcjJqo3rjZlDvEXTlHrrWobUT1B53J5RnQbqzaHptoKY7KK8LTw3nNFzsI5N7zrLbzNd7I67yhQ_D2TSco7Sx5dUzhOCz_aw=" alt="에티오피아 아바야 게이샤 / 시다모 블랜드 중배전 원두 홀빈 리버벨커피, 1kg" width="96" height="96" loading="lazy">
+    <span class="cp-body">
+      <span class="cp-label">☕ 산지·품종 이야기와 함께 고르는 원두</span>
+      <span class="cp-name">에티오피아 아바야 게이샤 / 시다모 블랜드 중배전 원두 홀빈 리버벨커피, 1kg</span>
+      <span class="cp-desc">게이샤·시다모 계열을 1kg 홀빈으로. 글에서 다룬 산지·가공 방식 표기를 실제 상품 정보와 대조해 보기 좋습니다.</span>
+      <span class="cp-cta">쿠팡에서 보기 &rarr;</span>
+    </span>
+  </a>
+  <p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡에서 확인하세요.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+
+
+
+
+
+
+
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-28"><div class="rc-cat">🎨 바리스타 스킬 & 라떼아트</div><div class="rc-title">아인슈페너 뜻 — 비엔나커피와 같은 음료일까, 크림 비율과 농도</div><div class="rc-date">2026. 11. 28</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-27"><div class="rc-cat">🎨 바리스타 스킬 & 라떼아트</div><div class="rc-title">롱블랙 뜻 — 아메리카노와 구분하는 법, 물 양과 크레마 특징</div><div class="rc-date">2026. 11. 27</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-26"><div class="rc-cat">🎨 바리스타 스킬 & 라떼아트</div><div class="rc-title">코르타도 뜻 — 플랫화이트·지브롤터와 구분하는 요령, 샷과 1:1 구성</div><div class="rc-date">2026. 11. 26</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#에스프레소토닉</span>
+      <span class="tag">#토닉워터</span>
+      <span class="tag">#음료레시피</span>
+      <span class="tag">#바리스타</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>에스프레소 1 : 토닉워터 3 안팎에서 시작해 1:2~1:4로 조절합니다.</strong></li>
+        <li><strong>얼음 → 토닉워터 → 에스프레소 순으로 천천히 붓습니다.</strong></li>
+        <li><strong>산미 있는 중약배전이 어울리고, 토닉워터는 새것을 차갑게 씁니다.</strong></li>
+        <li><strong>맛이 묻히면 토닉워터를 줄이고, 쓰면 원두와 추출을 바꿉니다.</strong></li>
+      </ul>
+    </div>
+
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>

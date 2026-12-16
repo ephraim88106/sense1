@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 235, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
+    categoryColor: { bg: "#fce7f3", text: "#9d174d" },
+    title: "에스프레소토닉 하는법 — 토닉워터 비율과 얼음 넣는 차례",
+    date: "2026.12.16",
+    summary: "에스프레소 토닉은 토닉워터 위에 에스프레소를 얹어 마시는 탄산 커피 음료입니다. 재료는 단 두 가지지만 비율과 붓는 순서에 따라 맛 차이가 큽니다. 기본 비율과 만드는 순서, 맛을 맞추는 요령을 정리했습니다.",
+    link: "coffee-article-2026-12-16.html"
+  },
+  {
     id: 234, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "그라인더 눈금 뜻 — 숫자가 클수록 굵은지와 모델별 읽는 법",
