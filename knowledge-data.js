@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 236, emoji: "🔥", category: "로스팅 & 원두 과학",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "산패 확인법 — 냄새와 기름기, 맛으로 보는 신호와 버려야 할 때",
+    date: "2026.12.17",
+    summary: "원두 산패는 볶은 원두 속 기름이 산소와 만나 변질되는 현상입니다. 향이 조금 약해진 것과는 다르며, 냄새와 기름기, 마신 뒤 맛으로 구분할 수 있습니다. 확인하는 순서와 버려야 하는 기준을 정리했습니다.",
+    link: "coffee-article-2026-12-17.html"
+  },
+  {
     id: 235, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
     categoryColor: { bg: "#fce7f3", text: "#9d174d" },
     title: "에스프레소토닉 하는법 — 토닉워터 비율과 얼음 넣는 차례",
