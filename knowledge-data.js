@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 237, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "드립 필터 종류 — 종이·융·메탈 필터별 맛 경향과 관리법",
+    date: "2026.12.18",
+    summary: "드립 필터는 가루는 걸러내고 추출액만 통과시키는 도구이지만, 재질에 따라 기름 성분과 미세 입자를 얼마나 통과시키는지가 달라 맛과 바디감이 달라집니다. 종이·융(천)·메탈 세 가지의 차이와 고르는 기준을 정리했습니다.",
+    link: "coffee-article-2026-12-18.html"
+  },
+  {
     id: 236, emoji: "🔥", category: "로스팅 & 원두 과학",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "산패 확인법 — 냄새와 기름기, 맛으로 보는 신호와 버려야 할 때",
