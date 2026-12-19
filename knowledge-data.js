@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 238, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "핸드드립 뜸 들이기 — 가루 2~3배 물과 30~45초, 안 부풀 때 확인할 점",
+    date: "2026.12.19",
+    summary: "뜸 들이기(블루밍)는 가루에 소량의 물을 먼저 부어 잠시 기다리는 단계입니다. 갓 볶은 원두 속 이산화탄소가 빠져나오게 해 이후 물이 가루 전체에 고르게 닿도록 돕습니다. 물 양과 시간, 가루가 안 부풀 때 확인할 점을 정리했습니다.",
+    link: "coffee-article-2026-12-19.html"
+  },
+  {
     id: 237, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "드립 필터 종류 — 종이·융·메탈 필터별 맛 경향과 관리법",
