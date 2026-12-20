@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 239, emoji: "☕", category: "커피 품종 & 가공법",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "1kg 몇 잔 계산 — 도징 18g·15~20g별 잔수와 잔당 원가 구하는 법",
+    date: "2026.12.20",
+    summary: "원두 1kg은 한 잔에 쓰는 가루 무게로 나누면 이론상 잔수가 나옵니다. 에스프레소 한 잔 18g이면 약 55잔, 핸드드립 15g이면 약 66잔입니다. 여기에 샷을 버리는 양과 분쇄 후 남는 양을 반영하면 실제 잔수가 줄어듭니다. 계산 방법을 단계별로 정리했습니다.",
+    link: "coffee-article-2026-12-20.html"
+  },
+  {
     id: 238, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#dcfce7", text: "#166534" },
     title: "핸드드립 뜸 들이기 — 가루 2~3배 물과 30~45초, 안 부풀 때 확인할 점",
