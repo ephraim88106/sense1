@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 240, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "샷이 너무 빨리 나올 때 — 18g 36g 25~30초 맞추는 순서와 맛 신호 확인",
+    date: "2026.12.21",
+    summary: "에스프레소 추출 시간은 가루 18g으로 액체 36g(약 1:2)을 뽑는 데 25~30초가 걸리는 것을 출발점으로 삼는 경우가 많습니다. 다만 시간은 분쇄도·도징·추출량이 만든 결과일 뿐 맞춰야 할 목표 자체는 아닙니다. 시간이 맛에 어떤 신호를 주는지와 조절 순서를 정리했습니다.",
+    link: "coffee-article-2026-12-21.html"
+  },
+  {
     id: 239, emoji: "☕", category: "커피 품종 & 가공법",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "1kg 몇 잔 계산 — 도징 18g·15~20g별 잔수와 잔당 원가 구하는 법",
