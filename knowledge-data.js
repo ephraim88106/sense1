@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 241, emoji: "🏪", category: "카페 창업 & 운영 실전",
+    categoryColor: { bg: "#fee2e2", text: "#991b1b" },
+    title: "보일러 종류 — 싱글·듀얼·열교환식 차이와 장단점",
+    date: "2026.12.23",
+    summary: "에스프레소 머신 보일러는 크게 싱글 보일러, 열교환식(HX), 듀얼 보일러로 나뉘고, 순간 가열 방식인 써모블록도 함께 비교됩니다. 차이는 추출 물과 스팀을 어떻게 나눠 데우는지에 있으며, 이것이 샷 온도의 안정성과 우유 음료를 만들 때의 속도를 결정합니다. 방식별 구조와 선택 요령을 정리했습니다.",
+    link: "coffee-article-2026-12-23.html"
+  },
+  {
     id: 240, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "샷이 너무 빨리 나올 때 — 18g 36g 25~30초 맞추는 순서와 맛 신호 확인",
