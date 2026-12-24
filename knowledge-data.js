@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 242, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
+    categoryColor: { bg: "#fce7f3", text: "#9d174d" },
+    title: "스페니시 라떼 뜻 — 연유 비율과 들어가는 재료",
+    date: "2026.12.24",
+    summary: "스페니시 라떼는 에스프레소와 우유에 가당 연유(스위튼드 컨덴스트 밀크)를 넣어 만드는 달콤한 라떼입니다. 설탕이나 시럽 대신 연유가 단맛과 진한 질감을 함께 내는 것이 특징입니다. 레시피는 매장과 자료마다 조금씩 다르므로, 이 글에서는 흔히 쓰는 범위를 기준으로 기본 비율과 만드는 순서, 헷갈리는 음료와의 차이를 정리했습니다.",
+    link: "coffee-article-2026-12-24.html"
+  },
+  {
     id: 241, emoji: "🏪", category: "카페 창업 & 운영 실전",
     categoryColor: { bg: "#fee2e2", text: "#991b1b" },
     title: "보일러 종류 — 싱글·듀얼·열교환식 차이와 장단점",

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스페니시 라떼 뜻 — 연유 비율과 들어가는 재료 | 바리스타 스페셜티</title>
+  <meta name="description" content="스페니시 라떼의 뜻과 만드는 순서를 정리했습니다. 샷·우유·연유 기본 비율, 뜨거운 잔과 아이스 레시피, 카페 콘 레체·카페라떼와 다른 점, 너무 달 때 조절하는 요령과 자주 묻는 질문을 담았습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-24">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="스페니시 라떼 뜻 — 연유 비율과 들어가는 재료 | 바리스타 스페셜티">
+<meta property="og:description" content="스페니시 라떼의 뜻과 만드는 순서를 정리했습니다. 샷·우유·연유 기본 비율, 뜨거운 잔과 아이스 레시피, 카페 콘 레체·카페라떼와 다른 점, 너무 달 때 조절하는 요령과 자주 묻는 질문을 담았습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-24">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-24T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-24T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-24#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-24", "headline": "스페니시 라떼 뜻 — 연유 비율과 들어가는 재료 | 바리스타 스페셜티", "description": "스페니시 라떼의 뜻과 만드는 순서를 정리했습니다. 샷·우유·연유 기본 비율, 뜨거운 잔과 아이스 레시피, 카페 콘 레체·카페라떼와 다른 점, 너무 달 때 조절하는 요령과 자주 묻는 질문을 담았습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-24", "dateModified": "2026-12-24", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">☕ 에스프레소 음료</span><span class="badge">스페니시 라떼</span><span class="badge">연유</span></div>
+    <h1>스페니시 라떼 뜻<br/>— 연유 비율과 들어가는 재료</h1>
+    <p class="subtitle"><strong>스페니시 라떼는 일반 라떼에 연유를 더한 음료입니다. 연유 양만 정하면 단맛은 쉽게 맞춰집니다.</strong></p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 24일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 5분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+    <div class="hook"><p>스페니시 라떼는 <strong>에스프레소와 우유에 가당 연유(스위튼드 컨덴스트 밀크)를 넣어 만드는 달콤한 라떼</strong>입니다. 설탕이나 시럽 대신 연유가 단맛과 진한 질감을 함께 내는 것이 특징입니다. 레시피는 매장과 자료마다 조금씩 다르므로, 이 글에서는 흔히 쓰는 범위를 기준으로 기본 비율과 만드는 순서, 헷갈리는 음료와의 차이를 정리했습니다.</p></div>
+    <h2 class="section-title">1. 스페니시 라떼는 어떤 음료인가요</h2>
+    <p>스페인 지역 음료에서 이름을 따왔다고 알려져 있으며, 우리나라 카페에서는 보통 <strong>샷 + 우유 + 연유</strong> 구성의 라떼를 가리킵니다. 같은 이름이어도 정해진 국제 표준 레시피가 있는 것은 아니어서, 가게마다 연유 양과 우유 질감이 다를 수 있습니다.</p>
+    <p>핵심은 연유입니다. 연유는 설탕이 들어간 농축 우유라 단맛뿐 아니라 걸쭉한 바디감을 더합니다. 반대로 설탕이 들어가지 않은 무가당 농축유(에바포레이티드 밀크)는 단맛이 거의 없으므로 대신 쓰면 음료의 성격이 달라집니다.</p>
+    <h2 class="section-title">2. 기본 비율과 재료</h2>
+    <table class="compare-table">
+      <thead><tr><th>재료</th><th>핫(1잔 기준)</th><th>아이스(1잔 기준)</th></tr></thead>
+      <tbody>
+        <tr><td class="em">에스프레소</td><td>1~2샷(약 30~60ml)</td><td>2샷(약 60ml)</td></tr>
+        <tr><td class="em">가당 연유</td><td>약 10~30g (1~2큰술 안팎)</td><td>약 20~40g</td></tr>
+        <tr><td class="em">우유</td><td>약 120~180ml</td><td>약 120~150ml</td></tr>
+        <tr><td class="em">얼음</td><td>없음</td><td>잔의 절반 이상</td></tr>
+      </tbody>
+    </table>
+    <div class="note-box"><div class="note-label">참고</div>위 수치는 흔히 쓰이는 범위입니다. 단맛 기준은 사람마다 다르므로 연유를 적게 시작해 조금씩 늘리는 편이 안전합니다. 연유 제품마다 당도와 점도가 다른 점도 감안하세요.</div>
+    <h2 class="section-title">3. 뜨거운 스페니시 라떼 만드는 순서</h2>
+    <div class="tip-box">
+      <div class="tip-title">핫 스페니시 라떼 순서</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>잔에 연유를 먼저 담습니다.</strong> 샷을 내릴 잔 바닥에 연유를 넣어 두면 뜨거운 샷과 만나 잘 풀립니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>샷을 내려 연유 위에 붓고 저어줍니다.</strong> 바닥에 연유가 남지 않도록 스푼으로 충분히 섞습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>우유를 스팀합니다.</strong> 일반 라떼처럼 부드러운 질감으로, 보통 60~65℃ 안팎까지 데웁니다. 연유가 이미 달기 때문에 너무 높은 온도로 올릴 필요는 없습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>우유를 붓습니다.</strong> 샷과 연유 섞은 위로 천천히 부어 층을 만들거나, 섞어서 내도 됩니다.</div></div>
+    </div>
+    <h2 class="section-title">4. 아이스 스페니시 라떼 만드는 순서</h2>
+    <p>아이스는 연유가 차가운 우유에 잘 풀리지 않는다는 점이 가장 큰 변수입니다. 그래서 <strong>따뜻한 샷에 연유를 먼저 녹인 뒤</strong> 차가운 우유와 얼음에 합치는 순서가 무난합니다.</p>
+    <p>잔에 연유와 갓 내린 샷을 넣고 충분히 저어 풀어 준 다음, 얼음을 채우고 우유를 부으면 됩니다. 얼음이 샷의 열로 많이 녹으면 맛이 싱거워지므로 샷이 어느 정도 식은 뒤 얼음을 넣거나 샷 양을 2샷으로 맞추는 방법을 씁니다. 같은 문제는 아이스 라떼 비율 글에서도 다뤘습니다.</p>
+    <h2 class="section-title">5. 카페 콘 레체·카페라떼와 다른 점</h2>
+    <table class="compare-table">
+      <thead><tr><th>음료</th><th>구성</th><th>단맛</th></tr></thead>
+      <tbody>
+        <tr><td class="em">카페라떼</td><td>에스프레소 + 스팀 우유</td><td>거의 없음(시럽은 선택)</td></tr>
+        <tr><td class="em">스페니시 라떼</td><td>에스프레소 + 우유 + 가당 연유</td><td>연유로 분명히 단 편</td></tr>
+        <tr><td class="em">카페 콘 레체</td><td>스페인식 커피 + 우유, 설탕을 따로 넣는 경우가 많음</td><td>설탕 양에 따라 다름</td></tr>
+        <tr><td class="em">비엔나커피(아인슈페너)</td><td>커피 위에 휘핑 크림</td><td>크림·설탕 사용에 따라 다름</td></tr>
+      </tbody>
+    </table>
+    <p>이름이 비슷해 혼동되지만, 스페니시 라떼를 다른 음료와 구분하는 기준은 <strong>연유를 직접 넣는지</strong>입니다. 카페 콘 레체는 나라와 가게에 따라 설명이 갈리므로 메뉴 설명을 확인하는 편이 정확합니다.</p>
+    <h2 class="section-title">6. 너무 달거나 밋밋할 때 조절 요령</h2>
+    <p><strong>너무 달 때</strong>는 연유를 줄이거나 샷을 늘립니다. 연유가 줄면 바디감도 함께 줄어드는 점을 감안해 우유를 조금 적게 넣어 농도를 맞춥니다. <strong>커피 맛이 묻힐 때</strong>는 쓴맛이 더해지는 다크 로스트나 에스프레소 블렌드를 쓰면 단맛에 밀리지 않습니다. 산미가 강한 밝은 로스트는 연유와 만나 맛이 따로 놀 수 있습니다.</p>
+    <p><strong>연유가 바닥에 가라앉을 때</strong>는 샷과 섞는 단계를 충분히 하거나, 연유를 미리 따뜻한 물이나 샷으로 풀어 사용합니다. 개봉한 연유는 냉장 보관하고 제품 표시 기한을 지켜 쓰는 것이 안전합니다.</p>
+    <h2 class="section-title">7. 카페에서 메뉴로 낼 때 챙길 점</h2>
+    <p>연유 양을 <strong>g 단위로 정해</strong> 두면 지점이나 사람이 달라도 맛이 일정합니다. 연유 튜브나 펌프 용량(1회 몇 g)을 알아 두고 잔 크기별 횟수를 레시피 카드에 적어 두세요. 우유와 연유가 들어가므로 알레르기 정보에 우유 포함을 표시하고, 연유 용기는 사용 후 입구를 닦아 위생을 관리해야 합니다.</p>
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 스페니시 라떼에 꼭 연유를 써야 하나요?</strong><br/>연유가 정의에 가까운 재료입니다. 설탕이나 시럽으로 단맛만 낼 수는 있지만 질감과 풍미가 달라지므로 같은 음료로 보기는 어렵습니다.</p>
+    <p><strong>Q. 연유 대신 무가당 농축유를 써도 되나요?</strong><br/>무가당 농축유는 단맛이 거의 없어 대체가 되지 않습니다. 쓰려면 설탕을 따로 넣어야 합니다.</p>
+    <p><strong>Q. 샷은 1샷과 2샷 중 무엇이 좋나요?</strong><br/>단맛이 강한 음료라 2샷이 커피 맛을 더 잘 살립니다. 부드럽게 마시고 싶다면 1샷도 무난합니다.</p>
+    <p><strong>Q. 우유 대신 오트 음료를 써도 되나요?</strong><br/>가능하지만 연유와 풀리는 정도, 맛 균형이 달라집니다. 연유 양을 줄여 시작해 보시기 바랍니다.</p>
+    <p><strong>Q. 연유는 얼마나 넣어야 달지 않나요?</strong><br/>핫 기준 10~15g에서 시작해 입맛에 맞춰 늘리는 방법을 권합니다. 제품 당도에 따라 같은 양도 느낌이 다를 수 있습니다.</p>
+
+
+
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-card-wrap{margin:36px 0 0;padding:0}
+.cp-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e8d8c8;border-left:4px solid #c8860a;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-card .cp-img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#f4ece4;flex:0 0 96px}
+.cp-body{display:block;min-width:0}
+.cp-label{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#c8860a;margin-bottom:4px}
+.cp-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:700;line-height:1.4;color:#2c1810;margin-bottom:5px}
+.cp-desc{display:block;font-size:12.5px;color:#6b5a50;line-height:1.55;margin-bottom:7px}
+.cp-cta{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:#2c1810;padding:4px 12px;border-radius:20px}
+.cp-disc{margin:8px 0 0;font-size:11px;line-height:1.5;color:#a08070}
+@media (max-width:520px){.cp-card{flex-direction:column;align-items:flex-start}.cp-card .cp-img{width:72px;height:72px}}
+</style>
+<div class="cp-card-wrap">
+  <a class="cp-card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9706030846&amp;itemId=29037599328&amp;vendorItemId=96035271033&amp;traceid=V0-153-3ddc017d9da00d09&amp;requestid=20261201084314079277228515&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=8" target="_blank" rel="nofollow sponsored noopener">
+    <img class="cp-img" src="https://ads-partners.coupang.com/image1/i-jLeZVJnu8HsxSPi42VJcJf-_hkDzqWIvgFE9twgf8EceIEqneA18AXrgUfmvKg26_qNIl-h1Nk9y-Dpmu9Hzq80mCgpVfStMaIPjt6JmR2LlQi7dx1pqz77ZH8CAXAw4tYRbjXok8MMgzb25kVovCylcVbV8Rg37dtiGpX8MjBLv-L7FMF3CB9olgzYAEW4xXngV9j9ckh34d2tJwpeaFUlzpdn4CS_P5F0Dv5YHCS_xpiV0Q0_Cp2Fplxr_2rBdX6IN50OxUUgVg5tMmpPMnLDPRn2Wzm65v1BJMZQd0KBfFxuuPQCiw524dpVg8umnMZ8kdz0551RqzcwEtfnEvWbLGSJpj56BxWmPu1xm8nwHvQfM2OlzBhBbCvPf2cCWL03b3_dbLvq6rNNLZuRDwaLBw9ouY7GZzJDzfNtgYG6rj6J0ow27W8nPE_CCPYlbdUf_WNHEN30ed_RrXfJs5fNT586OmqArTFbLFWz-8Xw_pgUYaijSCvQQ4g78tyNvOqTMegtlbro_xlA9o6OVEWNkbndH838iVBAuToTQCXqfE=" alt="제이커머스 홈카페 내열 도자기 라떼잔 세트 270ml 세라믹 바리스타" width="96" height="96" loading="lazy">
+    <span class="cp-body">
+      <span class="cp-label">☕ 잔 크기·비율 이야기와 함께</span>
+      <span class="cp-name">제이커머스 홈카페 내열 도자기 라떼잔 세트 270ml 세라믹 바리스타</span>
+      <span class="cp-desc">270ml 내열 도자기 잔. 글에서 비교한 잔 크기와 샷·우유 비율을 실제로 담아 확인해 보기 좋습니다.</span>
+      <span class="cp-cta">쿠팡에서 보기 &rarr;</span>
+    </span>
+  </a>
+  <p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡에서 확인하세요.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-16"><div class="rc-cat">🎨 바리스타 스킬 & 라떼아트</div><div class="rc-title">에스프레소토닉 하는법 — 토닉워터 비율과 얼음 넣는 차례</div><div class="rc-date">2026. 12. 16</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-28"><div class="rc-cat">🎨 바리스타 스킬 & 라떼아트</div><div class="rc-title">아인슈페너 뜻 — 비엔나커피와 같은 음료일까, 크림 비율과 농도</div><div class="rc-date">2026. 11. 28</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-11-27"><div class="rc-cat">🎨 바리스타 스킬 & 라떼아트</div><div class="rc-title">롱블랙 뜻 — 아메리카노와 구분하는 법, 물 양과 크레마 특징</div><div class="rc-date">2026. 11. 27</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#스페니시라떼</span>
+      <span class="tag">#연유</span>
+      <span class="tag">#라떼</span>
+      <span class="tag">#바리스타</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>스페니시 라떼는 에스프레소·우유·가당 연유로 만드는 달콤한 라떼입니다.</strong></li>
+        <li><strong>핫은 연유를 잔에 먼저 넣고 샷으로 풀며, 아이스는 따뜻한 샷에 연유를 녹인 뒤 얼음과 우유를 합칩니다.</strong></li>
+        <li><strong>연유는 10~15g에서 시작해 입맛에 맞춰 늘리고, 매장에서는 g 단위로 정해 둡니다.</strong></li>
+        <li><strong>무가당 농축유는 대체재가 아니며, 우유 알레르기 표시를 챙깁니다.</strong></li>
+      </ul>
+    </div>
+
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
