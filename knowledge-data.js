@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 243, emoji: "🏪", category: "카페 창업 & 운영 실전",
+    categoryColor: { bg: "#fee2e2", text: "#991b1b" },
+    title: "TDS 수율 계산 — 농도계로 18~22% 범위 확인하는 법",
+    date: "2026.12.25",
+    summary: "추출 수율은 가루로 넣은 원두 무게 중 몇 %가 물에 녹아 나왔는지를 나타내는 값입니다. 맛이 시거나 쓸 때 &#34;추출이 덜 됐다, 과했다&#34;를 감으로만 판단하지 않고 숫자로 확인하는 방법입니다. TDS 농도계로 잰 농도와 두 가지 무게만 있으면 계산할 수 있습니다. 아래 기준값은 SCA 등에서 널리 쓰이는 범위이며, 취향과 원두에 따라 달라질 수 있습니다.",
+    link: "coffee-article-2026-12-25.html"
+  },
+  {
     id: 242, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
     categoryColor: { bg: "#fce7f3", text: "#9d174d" },
     title: "스페니시 라떼 뜻 — 연유 비율과 들어가는 재료",
