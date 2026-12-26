@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 244, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "OPV 뜻 — 머신 9바 압력이 정해지는 원리와 압력계 확인법",
+    date: "2026.12.26",
+    summary: "에스프레소 압력은 뜨거운 물을 가루 사이로 밀어 넣는 힘이며, 일반적으로 9바 안팎이 기준처럼 쓰입니다. 다만 머신 표시 숫자와 실제 추출 상태는 다를 수 있습니다. 이 글에서는 9바가 왜 표준이 되었는지, 압력계는 어떻게 읽는지, 압력이 맞지 않을 때 무엇을 점검하는지 순서대로 정리했습니다.",
+    link: "coffee-article-2026-12-26.html"
+  },
+  {
     id: 243, emoji: "☕", category: "추출 기법 심층 가이드",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "TDS 수율 계산 — 농도계로 18~22% 범위 확인하는 법",
