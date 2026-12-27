@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>배전도 뜻 — 라이트·미디엄·다크 구분과 Agtron 수치 읽는 법 | 바리스타 스페셜티</title>
+  <meta name="description" content="원두 로스팅 단계를 구분하는 기준을 정리했습니다. 라이트·미디엄·다크의 색과 크랙 시점, Agtron 수치 읽는 법, 단계별 맛 경향, 추출 방식별 선택 요령과 자주 묻는 질문을 담았습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-27">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="배전도 뜻 — 라이트·미디엄·다크 구분과 Agtron 수치 읽는 법 | 바리스타 스페셜티">
+<meta property="og:description" content="원두 로스팅 단계를 구분하는 기준을 정리했습니다. 라이트·미디엄·다크의 색과 크랙 시점, Agtron 수치 읽는 법, 단계별 맛 경향, 추출 방식별 선택 요령과 자주 묻는 질문을 담았습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-27">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-27T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-27T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-27#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-27", "headline": "배전도 뜻 — 라이트·미디엄·다크 구분과 Agtron 수치 읽는 법 | 바리스타 스페셜티", "description": "원두 로스팅 단계를 구분하는 기준을 정리했습니다. 라이트·미디엄·다크의 색과 크랙 시점, Agtron 수치 읽는 법, 단계별 맛 경향, 추출 방식별 선택 요령과 자주 묻는 질문을 담았습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">🔥 로스팅</span><span class="badge">배전도</span><span class="badge">원두 선택</span></div>
+    <h1>배전도 뜻<br/>— 라이트·미디엄·다크 구분과 Agtron 수치 읽는 법</h1>
+    <p class="subtitle"><strong>원두 봉투의 라이트·미디엄·다크 표기는 무엇을 기준으로 나눌까요. 색, 크랙 시점, 수치로 정리했습니다.</strong></p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 27일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 5분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+    <div class="hook"><p><strong>배전도는 원두를 얼마나 볶았는지를 나타내는 말로, 로스팅 단계라고도 합니다. 생두를 얼마나 오래, 얼마나 높은 온도까지 볶았는지를 색과 크랙 시점으로 나눈 구분입니다.</strong> 다만 &#34;라이트&#34;나 &#34;다크&#34;의 경계는 로스터리마다 조금씩 다르고, 공식적으로 고정된 단일 기준은 없습니다. 이 글에서는 단계를 나누는 대표 기준, Agtron 수치 읽는 법, 단계별 맛 경향, 추출 방식에 맞는 선택 요령을 순서대로 정리했습니다.</p></div>
+    <h2 class="section-title">1. 로스팅 단계는 무엇으로 나누나요</h2>
+    <p>같은 생두라도 볶는 시간과 최종 온도에 따라 색과 맛이 크게 달라집니다. 단계를 나누는 기준은 크게 세 가지입니다. 첫째 <strong>원두의 색</strong>, 둘째 <strong>크랙(원두가 갈라지며 나는 소리) 시점</strong>, 셋째 <strong>색도계로 잰 수치</strong>입니다. 눈으로 보는 색은 조명과 개인차의 영향을 받기 때문에, 전문 현장에서는 수치를 함께 씁니다.</p>
+    <h2 class="section-title">2. 라이트·미디엄·다크 대표 구분표</h2>
+    <p>아래는 널리 쓰이는 일반적인 구분입니다. 온도와 명칭은 로스터리와 기계에 따라 차이가 있으므로 범위로 이해해 주세요.</p>
+    <table class="compare-table">
+      <thead><tr><th>구분</th><th>끝내는 시점(대략)</th><th>색·표면</th><th>맛 경향</th></tr></thead>
+      <tbody>
+        <tr><td class="em">라이트</td><td>1차 크랙 시작~직후</td><td>밝은 갈색, 표면 건조</td><td>산미와 향이 뚜렷하고 바디는 가벼움</td></tr>
+        <tr><td class="em">미디엄</td><td>1차 크랙 후 중반~종료 무렵</td><td>중간 갈색, 표면 건조</td><td>단맛·산미·쓴맛이 고르게 균형</td></tr>
+        <tr><td class="em">미디엄 다크</td><td>1차 크랙 종료~2차 크랙 직전</td><td>짙은 갈색, 약간의 윤기</td><td>쓴맛과 묵직함이 늘고 산미는 줄어듦</td></tr>
+        <tr><td class="em">다크</td><td>2차 크랙 진행 중~이후</td><td>매우 짙은 갈색, 기름이 배어 나옴</td><td>탄 향·스모키함, 쓴맛과 바디가 강함</td></tr>
+      </tbody>
+    </table>
+    <div class="note-box"><div class="note-label">참고</div>1차 크랙은 대략 190~200℃ 안팎, 2차 크랙은 대략 220~230℃ 안팎에서 들린다고 알려져 있습니다. 다만 센서 위치와 기계마다 표시 온도가 달라서, 온도 숫자보다 <strong>크랙 소리와 색</strong>으로 단계를 판단하는 경우가 많습니다.</div>
+    <h2 class="section-title">3. Agtron 수치 읽는 법</h2>
+    <p><strong>Agtron</strong>은 볶은 원두(또는 분쇄한 가루)에 빛을 비춰 반사되는 정도로 색을 수치화하는 방식입니다. 숫자가 <strong>클수록 밝게 볶은 원두</strong>, 작을수록 진하게 볶은 원두입니다. 대략 100에 가까우면 아주 연하게, 20 안팎이면 아주 진하게 볶은 상태입니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>Agtron 수치(대략)</th><th>일반적인 해석</th></tr></thead>
+      <tbody>
+        <tr><td class="em">약 70 이상</td><td>라이트 로스트로 보는 경우가 많음</td></tr>
+        <tr><td class="em">약 50~65</td><td>미디엄 범위로 보는 경우가 많음</td></tr>
+        <tr><td class="em">약 40 이하</td><td>다크 로스트로 보는 경우가 많음</td></tr>
+      </tbody>
+    </table>
+    <p>SCA의 컵핑 프로토콜은 컵핑용 원두를 Agtron 약 63 부근의 비교적 밝은 미디엄 라이트 수준에 맞추도록 안내합니다. 위 구간은 업계에서 흔히 쓰는 <strong>해석 예시</strong>이며 공식 고정 기준은 아닙니다. 또 같은 원두라도 통원두로 잰 값과 분쇄한 가루로 잰 값이 다르게 나올 수 있어, 표기할 때는 어느 쪽을 쟀는지 함께 적는 것이 좋습니다.</p>
+    <h2 class="section-title">4. 단계별 맛이 달라지는 이유</h2>
+    <p>볶는 시간이 길어질수록 원두 속 유기산은 줄고 당이 갈변하며 쓴맛 성분이 늘어납니다. 그래서 <strong>밝게 볶을수록 산미와 과일·꽃 향이 살아 있고, 진하게 볶을수록 신맛이 줄고 쓴맛·묵직함이 커지는</strong> 경향이 있습니다. 원두는 볶을수록 조직이 부서지기 쉬워지고 수분이 빠지므로 추출되는 속도도 달라집니다.</p>
+    <p>이 화학 변화의 자세한 과정은 로스팅 화학반응을 다룬 글에서 볼 수 있고, 여기서는 단계를 고르는 데 필요한 결과 중심으로만 정리했습니다.</p>
+    <h2 class="section-title">5. 추출 방식별 단계 선택 요령</h2>
+    <div class="tip-box">
+      <div class="tip-title">용도별 고르는 순서</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>산미를 즐기는지 먼저 정합니다.</strong> 과일 향과 산뜻함을 좋아하면 라이트~미디엄, 고소하고 묵직한 쪽이면 미디엄 다크 이상이 맞습니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>마시는 방식을 확인합니다.</strong> 핸드드립은 라이트~미디엄이 향을 잘 보여 주고, 우유를 넣는 라떼는 미디엄 다크 이상이 우유에 묻히지 않는 편입니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>밝게 볶은 원두는 물 온도를 높게 잡습니다.</strong> 조직이 단단해 추출이 더디므로 높은 온도와 고운 분쇄가 도움이 됩니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>진하게 볶은 원두는 온도를 낮춥니다.</strong> 같은 조건이면 쓴맛이 먼저 올라오기 쉬워 물 온도를 낮추거나 분쇄를 굵게 합니다.</div></div>
+      <div class="tip-item"><div class="tip-num">5</div><div class="tip-text"><strong>한 번에 하나만 바꿔 비교합니다.</strong> 단계, 분쇄도, 온도를 동시에 바꾸면 원인을 찾을 수 없습니다.</div></div>
+    </div>
+    <p>쓴맛이 고민이라면 단계를 한 칸 밝게 바꾸는 것도 방법입니다. 분쇄도와 물 온도로 쓴맛을 줄이는 방법은 핸드드립 쓴맛 글에서 다루었습니다.</p>
+    <h2 class="section-title">6. 봉투 표기를 확인하는 요령</h2>
+    <p>국내 원두 봉투에는 &#34;라이트&#34;, &#34;미디엄&#34;, &#34;시티&#34;, &#34;풀시티&#34;, &#34;프렌치&#34; 같은 말이 섞여 쓰입니다. 시티·풀시티는 미국식 명칭 계열로, 대체로 시티는 미디엄, 풀시티는 미디엄 다크에 가깝게 쓰이지만 업체마다 달라 <strong>같은 이름이라도 같은 색이 아닐 수 있습니다.</strong> 가능하면 로스터리가 공개한 Agtron 수치, 맛 노트, 볶은 날짜를 함께 확인하세요.</p>
+    <table class="compare-table">
+      <thead><tr><th>봉투 표기</th><th>확인할 것</th></tr></thead>
+      <tbody>
+        <tr><td class="em">단계 이름만 있음</td><td>맛 노트(과일·꽃 vs 초콜릿·견과)로 방향을 추정</td></tr>
+        <tr><td class="em">Agtron 수치 있음</td><td>통원두 기준인지 가루 기준인지 확인</td></tr>
+        <tr><td class="em">볶은 날짜 있음</td><td>로스팅 후 1~4주 이내에 마시는 것이 무난</td></tr>
+      </tbody>
+    </table>
+    <h2 class="section-title">7. 카페에서 단계를 정할 때</h2>
+    <p>메뉴 구성에 맞춰 단계를 정합니다. 우유 음료 비중이 높으면 미디엄 다크 블렌드가, 핸드드립·싱글오리진 비중이 높으면 라이트~미디엄 원두가 일반적입니다. 손님이 쓴맛을 불평할 때는 추출 과다보다 단계가 너무 진한 것이 원인인 경우도 있으니, 레시피를 점검하기 전에 원두 색부터 확인해 보세요.</p>
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 다크 로스트가 카페인이 더 적은가요?</strong><br/>볶는 정도에 따른 카페인 차이는 크지 않다고 알려져 있습니다. 무게 기준으로 보면 진하게 볶은 원두가 수분이 더 빠져 가볍기 때문에, 부피로 재는지 무게로 재는지에 따라 달라 보일 수 있습니다.</p>
+    <p><strong>Q. 기름이 배어 나온 원두는 상한 건가요?</strong><br/>다크 로스트에서는 2차 크랙 이후 기름이 표면으로 나오는 것이 자연스럽습니다. 다만 냄새가 시큼하거나 쩐내가 나면 산패를 의심해야 하며, 확인법은 산패 확인법 글을 참고하세요.</p>
+    <p><strong>Q. 라이트 로스트는 항상 시나요?</strong><br/>산미가 도드라지는 경향은 있지만 생두 품종과 가공 방식, 추출 조건에 따라 단맛 위주로 느껴지기도 합니다. 시게 느껴지면 물 온도를 올리거나 분쇄를 가늘게 해 보세요.</p>
+    <p><strong>Q. 눈으로 단계를 구분할 수 있나요?</strong><br/>대략의 구분은 가능하지만 조명에 따라 다르게 보입니다. 정확히 비교하려면 같은 조명에서 기준 샘플과 나란히 두거나 색도계 수치를 참고하세요.</p>
+    <p><strong>Q. 에스프레소용은 다크 로스트만 쓰나요?</strong><br/>그렇지 않습니다. 전통적으로 진한 단계가 많았지만 최근에는 미디엄이나 라이트 로스트로 에스프레소를 추출하는 매장도 많습니다. 다만 밝게 볶은 원두는 추출 조건이 더 까다롭습니다.</p>
+
+
+
+
+
+
+
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-card-wrap{margin:36px 0 0;padding:0}
+.cp-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e8d8c8;border-left:4px solid #c8860a;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-card .cp-img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#f4ece4;flex:0 0 96px}
+.cp-body{display:block;min-width:0}
+.cp-label{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#c8860a;margin-bottom:4px}
+.cp-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:700;line-height:1.4;color:#2c1810;margin-bottom:5px}
+.cp-desc{display:block;font-size:12.5px;color:#6b5a50;line-height:1.55;margin-bottom:7px}
+.cp-cta{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:#2c1810;padding:4px 12px;border-radius:20px}
+.cp-disc{margin:8px 0 0;font-size:11px;line-height:1.5;color:#a08070}
+@media (max-width:520px){.cp-card{flex-direction:column;align-items:flex-start}.cp-card .cp-img{width:72px;height:72px}}
+</style>
+<div class="cp-card-wrap">
+  <a class="cp-card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9210933178&amp;itemId=3747321601&amp;vendorItemId=80224368366&amp;traceid=V0-153-ef180e07fd6eb392&amp;requestid=20261201084302665212439752&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=3" target="_blank" rel="nofollow sponsored noopener">
+    <img class="cp-img" src="https://ads-partners.coupang.com/image1/plVzOx0Wq2opWOBZpneMri0zRBCik85qj2rdIuT_GxzBk2kv0w0kPt2_bjBCZkLs6fJ5VZy5vpyJPm40yl8t0rGJP03oy9De1adC1y5Ks4vdhhDKDpSdtcsiJ9QFWWRyt0lR7W1sxYR9IZoQT-RkP3LEX7qkhFbxxxxKFVKAoZWk-fg4pU_bnFJT5uCs_aWg143OtRsdoXlaPVp1Rtl91IQwgDJ0D12KBLhvrMJsa6IDg7ql2mKJuOSOaP7_I-ds-Y7nx-MH3ONbH7S6BTn55BaNKmQ8zAScDBKxg-P2RPJ7N3b9VpIMgrck7-ISo4L37AaPqRf0OQrhWohuJdyFiUFHxpRI5jdhCBbS267GWYYwx2No-_VTnMQGjsDPujDYP35TVOu79lSmlY2pgJ7RVj0490lu70HCzrHk4EkPLsRfypaNqspf1N6ZRHNIAa_ZrNlE3-uIwdLpzaTFZT3-ZgVQBKMPKJ057Q6Cp3FKqmw9KtSN9h_4IZ101fbg1cbW9OuCF_kZFsh8535iiaHPDfe1WY4JV5hHHLUhKSK4ezwmit2iUcM379ra3c1u-amM_H5RWnYcxAjd4C14OkbmY7MbWZxH" alt="루프트커피 커피 스페셜티 에스프레소 블렌드 원두커피" width="96" height="96" loading="lazy">
+    <span class="cp-body">
+      <span class="cp-label">🔥 배전도·블렌드 이야기와 함께</span>
+      <span class="cp-name">루프트커피 커피 스페셜티 에스프레소 블렌드 원두커피</span>
+      <span class="cp-desc">에스프레소용 스페셜티 블렌드. 글에서 말한 배전도·산미·바디감을 같은 기준으로 비교해 볼 때 무난한 선택입니다.</span>
+      <span class="cp-cta">쿠팡에서 보기 &rarr;</span>
+    </span>
+  </a>
+  <p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡에서 확인하세요.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-20"><div class="rc-cat">☕ 커피 품종 & 가공법</div><div class="rc-title">1kg 몇 잔 계산 — 도징 18g·15~20g별 잔수와 잔당 원가 구하는 법</div><div class="rc-date">2026. 12. 20</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-13"><div class="rc-cat">☕ 커피 품종 & 가공법</div><div class="rc-title">코나 블렌드 뜻 — 코나 함량 10% 규정과 100% 코나 표기법</div><div class="rc-date">2026. 12. 13</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-06"><div class="rc-cat">☕ 커피 품종 & 가공법</div><div class="rc-title">카페모카 뜻 — 라떼와 구분하는 법, 초콜릿 소스 비율과 샷 구성</div><div class="rc-date">2026. 12. 06</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#로스팅단계</span>
+      <span class="tag">#Agtron</span>
+      <span class="tag">#배전도</span>
+      <span class="tag">#바리스타</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>로스팅 단계는 색, 크랙 시점, Agtron 수치로 나누며 공식 고정 기준은 없습니다.</strong></li>
+        <li><strong>Agtron은 숫자가 클수록 밝게 볶은 원두를 뜻하며, 통원두와 가루 값이 다를 수 있습니다.</strong></li>
+        <li><strong>밝을수록 산미와 향이, 진할수록 쓴맛과 바디가 두드러지는 경향이 있습니다.</strong></li>
+        <li><strong>봉투의 단계 이름은 업체마다 달라 맛 노트와 수치를 함께 확인합니다.</strong></li>
+      </ul>
+    </div>
+
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>
