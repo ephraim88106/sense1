@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 246, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "반자동 전자동 캡슐 머신 고르는 법 — 하루 추출량별 장단점과 관리 부담",
+    date: "2026.12.28",
+    summary: "에스프레소 머신은 물 압력으로 에스프레소를 뽑는 장비이며, 사람이 직접 맡는 작업의 범위에 따라 수동(레버), 반자동, 전자동, 캡슐 방식으로 나눕니다. 같은 이름으로 팔려도 구성이 제각각이어서 처음 고르는 분이 가장 헷갈리는 부분입니다. 이 글에서는 방식별 차이, 내부 구성, 장단점, 카페와 가정에서 고르는 기준을 순서대로 정리했습니다.",
+    link: "coffee-article-2026-12-28.html"
+  },
+  {
     id: 245, emoji: "🔥", category: "로스팅 & 원두 과학",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "배전도 뜻 — 라이트·미디엄·다크 구분과 Agtron 수치 읽는 법",
