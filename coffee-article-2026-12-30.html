@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>감량률 뜻 — 생두가 볶으면 12~20% 가벼워지는 이유와 계산법 | 바리스타 스페셜티</title>
+  <meta name="description" content="로스팅 감량률이 무엇인지, 생두 대비 얼마나 줄어드는지, 배전도별 대략의 범위와 직접 계산하는 방법, 원두를 고를 때 읽는 법을 정리했습니다.">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      background: #faf7f2;
+      color: #2c1810;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ── 헤더 ── */
+    .article-header {
+      background: linear-gradient(135deg, #2c1810 0%, #6b3a2a 60%, #c8860a 100%);
+      color: #faf7f2;
+      padding: 48px 24px 40px;
+      margin-bottom: 0;
+    }
+    .article-header .inner { max-width: 800px; margin: 0 auto; }
+    .badges { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 0.05em;
+    }
+    .badge.hot { background: #c8860a; border-color: #c8860a; }
+    .article-header h1 {
+      font-size: clamp(22px, 4vw, 34px);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+    .article-header .subtitle {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+    .meta-row {
+      display: flex;
+      gap: 20px;
+      font-size: 13px;
+      opacity: 0.75;
+      flex-wrap: wrap;
+    }
+
+    /* ── 본문 ── */
+    .article-body { padding: 40px 0 0; }
+
+    /* 훅 문장 */
+    .hook {
+      font-size: 18px;
+      font-weight: 700;
+      color: #6b3a2a;
+      border-left: 5px solid #c8860a;
+      padding: 16px 20px;
+      background: #fff8f0;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    /* 핵심 요약 박스 */
+    .summary-box {
+      background: #2c1810;
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+    }
+    .summary-box h3 {
+      font-size: 13px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #c8860a;
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+    .summary-box ul { list-style: none; padding: 0; }
+    .summary-box ul li {
+      padding: 6px 0;
+      padding-left: 24px;
+      position: relative;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .summary-box ul li::before {
+      content: '☕';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    /* 소제목 */
+    h2.section-title {
+      font-size: 22px;
+      font-weight: 900;
+      color: #2c1810;
+      margin: 48px 0 20px;
+      padding-left: 18px;
+      border-left: 5px solid #c8860a;
+      line-height: 1.4;
+    }
+    p { font-size: 15.5px; margin-bottom: 18px; color: #3a2218; }
+    strong { color: #6b3a2a; }
+
+    /* 실전 팁 박스 */
+    .tip-box {
+      background: linear-gradient(135deg, #fff8e7, #ffedc8);
+      border: 2px solid #c8860a;
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin: 36px 0;
+    }
+    .tip-box .tip-title {
+      font-size: 14px;
+      font-weight: 900;
+      color: #c8860a;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .tip-item {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+      align-items: flex-start;
+    }
+    .tip-num {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      background: #c8860a;
+      color: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 13px;
+    }
+    .tip-text { font-size: 14.5px; line-height: 1.7; color: #3a2218; }
+    .tip-text strong { color: #6b3a2a; }
+
+    /* 데이터 하이라이트 */
+    .data-highlight {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .data-card {
+      background: #fff;
+      border: 1px solid #e8d8c8;
+      border-radius: 10px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(107,58,42,0.07);
+    }
+    .data-card .num {
+      font-size: 28px;
+      font-weight: 900;
+      color: #6b3a2a;
+      display: block;
+    }
+    .data-card .label {
+      font-size: 12px;
+      color: #8a6a5a;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    /* 마무리 */
+    .closing-box {
+      background: linear-gradient(135deg, #6b3a2a, #2c1810);
+      color: #faf7f2;
+      border-radius: 12px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    .closing-box h3 { font-size: 18px; font-weight: 900; margin-bottom: 16px; color: #c8860a; }
+    .closing-box p { color: #f0e8de; font-size: 15px; margin-bottom: 10px; }
+
+    /* 태그 & 푸터 */
+    .tags { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      background: #fff;
+      border: 1px solid #c8860a;
+      color: #6b3a2a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 20px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid #e8d8c8;
+      font-size: 12px;
+      color: #a08070;
+      line-height: 1.6;
+    }
+
+    /* 비교 테이블 */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(107,58,42,0.07);
+      font-size: 14px;
+    }
+    .compare-table thead { background: #6b3a2a; color: #faf7f2; }
+    .compare-table th { padding: 12px 14px; text-align: left; font-weight: 700; }
+    .compare-table td { padding: 11px 14px; border-bottom: 1px solid #f0e8de; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:nth-child(even) td { background: #fdf9f5; }
+    .compare-table .em { color: #c8860a; font-weight: 700; }
+
+    /* 경고/참고 박스 */
+    .note-box {
+      background: #fff;
+      border-left: 4px solid #6b3a2a;
+      padding: 16px 20px;
+      border-radius: 0 8px 8px 0;
+      margin: 24px 0;
+      font-size: 14.5px;
+    }
+    .note-box .note-label {
+      font-size: 12px;
+      font-weight: 900;
+      color: #6b3a2a;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .article-header { padding: 36px 20px 30px; }
+      h2.section-title { font-size: 19px; }
+      .data-highlight { grid-template-columns: repeat(2, 1fr); }
+      .compare-table { font-size: 13px; }
+      .compare-table th, .compare-table td { padding: 9px 10px; }
+    }
+  </style>
+<!-- SEO:BEGIN -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://coffee.ephseed.com/coffee-article-2026-12-30">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KCA 바리스타 포털">
+<meta property="og:title" content="감량률 뜻 — 생두가 볶으면 12~20% 가벼워지는 이유와 계산법 | 바리스타 스페셜티">
+<meta property="og:description" content="로스팅 감량률이 무엇인지, 생두 대비 얼마나 줄어드는지, 배전도별 대략의 범위와 직접 계산하는 방법, 원두를 고를 때 읽는 법을 정리했습니다.">
+<meta property="og:url" content="https://coffee.ephseed.com/coffee-article-2026-12-30">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://coffee.ephseed.com/assets/og-default.png">
+<meta property="article:published_time" content="2026-12-30T09:00:00+09:00">
+<meta property="article:modified_time" content="2026-12-30T09:00:00+09:00">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6H7ZKF5GE"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-L6H7ZKF5GE");</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://coffee.ephseed.com/#organization", "name": "KCA 바리스타 포털", "url": "https://coffee.ephseed.com/"}, {"@type": "WebSite", "@id": "https://coffee.ephseed.com/#website", "url": "https://coffee.ephseed.com/", "name": "KCA 바리스타 포털", "inLanguage": "ko-KR", "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}, {"@type": "Article", "@id": "https://coffee.ephseed.com/coffee-article-2026-12-30#page", "url": "https://coffee.ephseed.com/coffee-article-2026-12-30", "headline": "감량률 뜻 — 생두가 볶으면 12~20% 가벼워지는 이유와 계산법 | 바리스타 스페셜티", "description": "로스팅 감량률이 무엇인지, 생두 대비 얼마나 줄어드는지, 배전도별 대략의 범위와 직접 계산하는 방법, 원두를 고를 때 읽는 법을 정리했습니다.", "inLanguage": "ko-KR", "image": "https://coffee.ephseed.com/assets/og-default.png", "isPartOf": {"@id": "https://coffee.ephseed.com/#website"}, "datePublished": "2026-12-30", "dateModified": "2026-12-30", "author": {"@id": "https://coffee.ephseed.com/#organization"}, "publisher": {"@id": "https://coffee.ephseed.com/#organization"}}]}</script>
+<!-- SEO:END -->
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 상단 배너 (300x250)            -->
+<!-- 페이지 최상단, 콘텐츠 시작 직전 위치            -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<div class="kakao-top-ad" style="display:flex;justify-content:center;margin:20px auto 30px;width:fit-content;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-hn8rh47xe9PjfTNC"
+    data-ad-width="300"
+    data-ad-height="250"></ins>
+</div>
+
+
+<!-- ═══ 헤더 ═══ -->
+<div class="article-header">
+  <div class="inner">
+    <div class="badges"><span class="badge hot">🔥 로스팅</span><span class="badge">감량률</span><span class="badge">배전도</span></div>
+    <h1>감량률 뜻<br/>— 생두가 볶으면 12~20% 가벼워지는 이유와 계산법</h1>
+    <p class="subtitle"><strong>생두가 볶이면서 얼마나 가벼워지는지, 그 숫자로 무엇을 알 수 있는지 정리했습니다.</strong></p>
+    <div class="meta-row">
+      <span>📅 2026년 12월 30일</span>
+      <span>✍️ 스페셜티 바리스타 10년 경력</span>
+      <span>⏱️ 읽는 데 약 5분</span>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="article-body">
+        <div class="hook"><p><strong>로스팅 감량률은 생두를 볶은 뒤 줄어든 무게를 생두 무게로 나눈 비율이며, 보통 12~20% 사이에 놓입니다.</strong> 생두에 들어 있던 수분이 빠지고 일부 성분이 가스로 날아가기 때문에 생기는 현상입니다. 감량률을 알면 원두 한 봉지를 만들려면 생두가 얼마나 필요한지 계산할 수 있고, 배전도를 숫자로 가늠할 수도 있습니다.</p></div>
+    <h2 class="section-title">1. 감량률은 무엇인가요</h2>
+    <p>생두는 보통 수분을 10~12% 정도 머금고 있습니다. 로스팅 중 이 수분이 증발하고, 이산화탄소와 휘발성 성분이 빠져나가며, 얇은 껍질(채프)이 떨어져 나갑니다. 그 결과 볶고 난 원두는 처음 넣은 생두보다 가벼워집니다. 이 줄어든 비율을 <strong>감량률(무게 손실률)</strong>이라고 부릅니다.</p>
+    <div class="note-box"><div class="note-label">계산식</div>감량률(%) = (생두 무게 − 원두 무게) ÷ 생두 무게 × 100. 예를 들어 생두 1,000g을 볶아 850g이 나왔다면 감량률은 15%입니다.</div>
+    <h2 class="section-title">2. 배전도별 감량률 범위</h2>
+    <p>같은 생두라도 오래, 높은 온도까지 볶을수록 더 많이 가벼워집니다. 아래 수치는 로스팅 자료에서 흔히 쓰이는 <strong>대략의 범위</strong>이며, 생두 수분과 기계, 로스터 기준에 따라 달라집니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>배전도</th><th>감량률(대략)</th><th>특징</th></tr></thead>
+      <tbody>
+        <tr><td class="em">약배전</td><td>12~14% 안팎</td><td>수분 위주로 빠지고 산미와 향이 살아 있음</td></tr>
+        <tr><td class="em">중배전</td><td>14~16% 안팎</td><td>1차 크랙 이후 단맛과 고소함이 늘어남</td></tr>
+        <tr><td class="em">강배전</td><td>16~20% 이상</td><td>성분 손실이 커지고 쓴맛·스모키함이 강해짐</td></tr>
+      </tbody>
+    </table>
+    <h2 class="section-title">3. 감량률로 원두 원가 계산하기</h2>
+    <p>원두를 직접 볶아 파는 카페에서는 생두 단가에 감량률을 반영해야 정확한 원가가 나옵니다. 감량률이 15%라면 생두 1kg에서 원두는 약 850g이 나옵니다. 생두가 kg당 12,000원이라면 원두 kg당 원가는 12,000 ÷ 0.85 ≈ 14,100원 정도입니다. 여기에 로스팅 비용과 포장 비용은 별도로 더합니다.</p>
+    <div class="tip-box">
+      <div class="tip-title">감량률 계산 순서</div>
+      <div class="tip-item"><div class="tip-num">1</div><div class="tip-text"><strong>볶기 전 생두 무게를 잽니다.</strong> 같은 저울로 같은 조건에서 재야 비교가 됩니다.</div></div>
+      <div class="tip-item"><div class="tip-num">2</div><div class="tip-text"><strong>식힌 뒤 원두 무게를 잽니다.</strong> 따뜻할 때 재면 수분이 남아 있어 값이 다르게 나옵니다.</div></div>
+      <div class="tip-item"><div class="tip-num">3</div><div class="tip-text"><strong>식에 대입합니다.</strong> (생두 − 원두) ÷ 생두 × 100으로 계산합니다.</div></div>
+      <div class="tip-item"><div class="tip-num">4</div><div class="tip-text"><strong>배치마다 기록합니다.</strong> 같은 레시피인데 감량률이 달라지면 화력이나 투입량 변화를 의심합니다.</div></div>
+    </div>
+    <h2 class="section-title">4. 감량률은 품질 점검 수단입니다</h2>
+    <p>로스터는 감량률을 배전도를 점검하는 보조 지표로 씁니다. 같은 생두, 같은 프로파일인데 감량률이 평소보다 낮으면 덜 볶였거나 수분이 덜 빠졌을 가능성이 있고, 높으면 과하게 볶였을 수 있습니다. 다만 <strong>감량률만으로 맛을 판단할 수는 없습니다.</strong> 색도 측정값과 크랙 시점, 발현 시간을 함께 봐야 합니다.</p>
+    <h2 class="section-title">5. 소비자가 활용하는 법</h2>
+    <p>포장지에 감량률이 적혀 있는 경우는 드뭅니다. 대신 배전도 표기와 볶은 날짜를 먼저 확인합니다. 감량률은 직접 볶는 분이나 원두를 납품받는 카페 운영자가 원가와 일관성을 관리할 때 유용합니다. 같은 가격이라면 강배전 원두가 생두 기준으로는 더 많이 줄어든 결과라는 점을 이해해 두면 가격 차이를 해석하는 데 도움이 됩니다.</p>
+    <table class="compare-table">
+      <thead><tr><th>상황</th><th>확인할 점</th></tr></thead>
+      <tbody>
+        <tr><td class="em">감량률이 평소보다 낮을 때</td><td>투입량이 많았는지, 화력이 약했는지, 생두 수분이 높았는지</td></tr>
+        <tr><td class="em">감량률이 평소보다 높을 때</td><td>배출 시점이 늦었는지, 예열이 과했는지</td></tr>
+        <tr><td class="em">값이 매번 들쭉날쭉할 때</td><td>저울 오차, 원두 식힘 상태, 측정 방법이 일정한지</td></tr>
+      </tbody>
+    </table>
+    <h2 class="section-title">자주 묻는 질문</h2>
+    <p><strong>Q. 감량률이 높으면 무조건 맛이 나쁜가요?</strong><br/>아닙니다. 강배전은 원래 감량률이 높습니다. 같은 배전도 기준에서 평소보다 지나치게 벗어났을 때가 문제입니다.</p>
+    <p><strong>Q. 생두 수분이 높으면 감량률도 높아지나요?</strong><br/>일반적으로 수분이 많을수록 빠져나갈 물이 많아 감량률이 올라가는 경향이 있습니다. 생두 상태 확인이 중요한 이유입니다.</p>
+    <p><strong>Q. 집에서도 감량률을 잴 수 있나요?</strong><br/>0.1g 단위 저울만 있으면 가능합니다. 볶기 전후 무게를 재서 식에 넣으면 됩니다.</p>
+    <p><strong>Q. 감량률과 배전도는 같은 건가요?</strong><br/>같지 않습니다. 감량률은 무게 변화, 배전도는 볶은 정도(색과 풍미)를 나타내며 서로 상관은 있지만 별개의 지표입니다.</p>
+    <p><strong>Q. KCA 시험에 나오나요?</strong><br/>로스팅 이론의 일부로 다뤄질 수 있습니다. 정확한 출제 범위는 협회 공지를 확인하세요.</p>
+
+
+<!-- COUPANG-CARD:BEGIN -->
+<style>
+.cp-card-wrap{margin:36px 0 0;padding:0}
+.cp-card{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #e8d8c8;border-left:4px solid #c8860a;border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;transition:box-shadow .2s,transform .2s}
+.cp-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.cp-card .cp-img{width:96px;height:96px;object-fit:cover;border-radius:8px;background:#f4ece4;flex:0 0 96px}
+.cp-body{display:block;min-width:0}
+.cp-label{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#c8860a;margin-bottom:4px}
+.cp-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;font-weight:700;line-height:1.4;color:#2c1810;margin-bottom:5px}
+.cp-desc{display:block;font-size:12.5px;color:#6b5a50;line-height:1.55;margin-bottom:7px}
+.cp-cta{display:inline-block;font-size:12px;font-weight:900;color:#fff;background:#2c1810;padding:4px 12px;border-radius:20px}
+.cp-disc{margin:8px 0 0;font-size:11px;line-height:1.5;color:#a08070}
+@media (max-width:520px){.cp-card{flex-direction:column;align-items:flex-start}.cp-card .cp-img{width:72px;height:72px}}
+</style>
+<div class="cp-card-wrap">
+  <a class="cp-card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4166987&amp;pageKey=9210933178&amp;itemId=3747321601&amp;vendorItemId=80224368366&amp;traceid=V0-153-ef180e07fd6eb392&amp;requestid=20261201084302665212439752&amp;token=31850C%7CMIXED&amp;pt=0&amp;slot=3" target="_blank" rel="nofollow sponsored noopener">
+    <img class="cp-img" src="https://ads-partners.coupang.com/image1/plVzOx0Wq2opWOBZpneMri0zRBCik85qj2rdIuT_GxzBk2kv0w0kPt2_bjBCZkLs6fJ5VZy5vpyJPm40yl8t0rGJP03oy9De1adC1y5Ks4vdhhDKDpSdtcsiJ9QFWWRyt0lR7W1sxYR9IZoQT-RkP3LEX7qkhFbxxxxKFVKAoZWk-fg4pU_bnFJT5uCs_aWg143OtRsdoXlaPVp1Rtl91IQwgDJ0D12KBLhvrMJsa6IDg7ql2mKJuOSOaP7_I-ds-Y7nx-MH3ONbH7S6BTn55BaNKmQ8zAScDBKxg-P2RPJ7N3b9VpIMgrck7-ISo4L37AaPqRf0OQrhWohuJdyFiUFHxpRI5jdhCBbS267GWYYwx2No-_VTnMQGjsDPujDYP35TVOu79lSmlY2pgJ7RVj0490lu70HCzrHk4EkPLsRfypaNqspf1N6ZRHNIAa_ZrNlE3-uIwdLpzaTFZT3-ZgVQBKMPKJ057Q6Cp3FKqmw9KtSN9h_4IZ101fbg1cbW9OuCF_kZFsh8535iiaHPDfe1WY4JV5hHHLUhKSK4ezwmit2iUcM379ra3c1u-amM_H5RWnYcxAjd4C14OkbmY7MbWZxH" alt="루프트커피 커피 스페셜티 에스프레소 블렌드 원두커피" width="96" height="96" loading="lazy">
+    <span class="cp-body">
+      <span class="cp-label">🔥 배전도·블렌드 이야기와 함께</span>
+      <span class="cp-name">루프트커피 커피 스페셜티 에스프레소 블렌드 원두커피</span>
+      <span class="cp-desc">에스프레소용 스페셜티 블렌드. 글에서 말한 배전도·산미·바디감을 같은 기준으로 비교해 볼 때 무난한 선택입니다.</span>
+      <span class="cp-cta">쿠팡에서 보기 &rarr;</span>
+    </span>
+  </a>
+  <p class="cp-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 가격·재고는 쿠팡에서 확인하세요.</p>
+</div>
+<!-- COUPANG-CARD:END -->
+
+
+
+
+
+<!-- RELATED:BEGIN -->
+<style>
+.related-section{margin:48px 0 0;padding:32px 0 0;border-top:2px solid #e8d8c8}
+.related-section h3{font-size:17px;font-weight:900;color:#2c1810;margin-bottom:20px}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.related-card{background:#fff;border:1px solid #e8d8c8;border-radius:10px;padding:16px 18px;
+  text-decoration:none;color:inherit;display:block;transition:box-shadow .2s,transform .2s}
+.related-card:hover{box-shadow:0 6px 20px rgba(107,58,42,.13);transform:translateY(-2px)}
+.related-card .rc-cat{font-size:11px;font-weight:700;color:#c8860a;margin-bottom:6px}
+.related-card .rc-title{font-size:13.5px;font-weight:700;color:#2c1810;line-height:1.45;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.related-card .rc-date{font-size:11px;color:#a08070;margin-top:8px}
+</style>
+<div class="related-section"><h3>📚 함께 읽으면 좋은 글</h3><div class="related-grid"><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-29"><div class="rc-cat">🔥 로스팅 & 원두 과학</div><div class="rc-title">1차 크랙 2차 크랙 뜻 — 소리와 온도로 보는 배전도별 멈추는 시점</div><div class="rc-date">2026. 12. 29</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-27"><div class="rc-cat">🔥 로스팅 & 원두 과학</div><div class="rc-title">배전도 뜻 — 라이트·미디엄·다크 구분과 Agtron 수치 읽는 법</div><div class="rc-date">2026. 12. 27</div></a><a class="related-card" href="https://coffee.ephseed.com/coffee-article-2026-12-17"><div class="rc-cat">🔥 로스팅 & 원두 과학</div><div class="rc-title">산패 확인법 — 냄새와 기름기, 맛으로 보는 신호와 버려야 할 때</div><div class="rc-date">2026. 12. 17</div></a></div></div>
+<!-- RELATED:END -->
+<div class="tags">
+      <span class="tag">#로스팅감량률</span>
+      <span class="tag">#무게손실</span>
+      <span class="tag">#로스팅</span>
+      <span class="tag">#배전도</span>
+    </div>
+    <div class="summary-box" style="margin-top:40px">
+      <h3>요약</h3>
+      <ul>
+        <li><strong>감량률은 (생두 − 원두) ÷ 생두 × 100이며, 보통 12~20% 범위입니다.</strong></li>
+        <li><strong>약배전은 낮고 강배전은 높으며, 수치는 기계와 생두에 따라 달라집니다.</strong></li>
+        <li><strong>감량률로 원두 원가를 계산하면 생두 단가를 (1 − 감량률)로 나눕니다.</strong></li>
+        <li><strong>감량률은 보조 지표이며 색도·크랙 시점과 함께 봐야 합니다.</strong></li>
+      </ul>
+    </div>
+
+</div><!-- /container -->
+
+
+
+
+<!-- ============================================= -->
+<!-- 카카오 애드핏: 우측 사이드바 고정 광고 (160x600) -->
+<!-- 데스크탑: 화면 오른쪽 고정 / 태블릿 이하: 하단   -->
+<!-- ads_fix.py 가 자동 주입 — 직접 지우지 말 것     -->
+<!-- ============================================= -->
+<style>
+  .kakao-sidebar-fixed{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:900;background:rgba(255,255,255,0.95);border-radius:12px;padding:10px;box-shadow:0 4px 20px rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08);}
+  @media (max-width:1400px){.kakao-sidebar-fixed{position:static;transform:none;display:flex;justify-content:center;margin:30px auto;width:fit-content;}}
+</style>
+<div class="kakao-sidebar-fixed">
+    <ins class="kakao_ad_area" style="display:none;"
+    data-ad-unit="DAN-q3Gqza2plqVgg8uW"
+    data-ad-width="160"
+    data-ad-height="600"></ins>
+</div>
+<!-- 새 도메인 전용 유닛 -->
+<div class="kakao-ad-lead" style="display:flex;justify-content:center;align-items:center;margin:14px auto;max-width:100%;overflow:hidden;">
+<ins class="kakao_ad_area" style="display:none;"
+data-ad-unit="DAN-9S7Ka99jukqetMgb"
+data-ad-width="300"
+data-ad-height="250"></ins>
+</div>
+<style>
+/* 728x90 은 모바일 화면에 들어가지 않는다. 가로 넘침·미노출 방지 */
+@media (max-width:767px){
+  ins.kakao_ad_area[data-ad-width="728"]{display:none !important;}
+  .fixed-top-ad{display:none !important;}
+}
+</style>
+<script type="text/javascript" src="//t1.kakaocdn.net/kas/static/ba.min.js" async></script>
+<!-- BIZINFO:BEGIN -->
+<div style="text-align:center;padding:16px 12px;font-size:12px;line-height:1.7;color:#666;background:#f1f3f5;border-top:1px solid #e0e0e0;">
+  <p style="margin:0;">에브라임 시드(Ephraim Seed) · 대표 김남호 · 사업자등록번호 359-05-03748</p>
+  <p style="margin:2px 0 0;">인천광역시 연수구 아카데미로 446 · 전화 010-5944-0714 · 이메일 ephraimseed88@gmail.com</p>
+  <p style="margin:2px 0 0;">© 2026 에브라임 시드(Ephraim Seed) All Rights Reserved</p>
+</div>
+<!-- BIZINFO:END -->
+</body>
+</html>

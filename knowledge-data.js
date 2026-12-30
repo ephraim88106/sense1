@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 248, emoji: "🔥", category: "로스팅 & 원두 과학",
+    categoryColor: { bg: "#fef3c7", text: "#92400e" },
+    title: "감량률 뜻 — 생두가 볶으면 12~20% 가벼워지는 이유와 계산법",
+    date: "2026.12.30",
+    summary: "로스팅 감량률은 생두를 볶은 뒤 줄어든 무게를 생두 무게로 나눈 비율이며, 보통 12~20% 사이에 놓입니다. 생두에 들어 있던 수분이 빠지고 일부 성분이 가스로 날아가기 때문에 생기는 현상입니다. 감량률을 알면 원두 한 봉지를 만들려면 생두가 얼마나 필요한지 계산할 수 있고, 배전도를 숫자로 가늠할 수도 있습니다.",
+    link: "coffee-article-2026-12-30.html"
+  },
+  {
     id: 247, emoji: "🔥", category: "로스팅 & 원두 과학",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "1차 크랙 2차 크랙 뜻 — 소리와 온도로 보는 배전도별 멈추는 시점",
