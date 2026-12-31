@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 249, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
+    categoryColor: { bg: "#fce7f3", text: "#9d174d" },
+    title: "마키아또 뜻 — 라떼 마키아또와 헷갈릴 때, 거품 분량과 주문법",
+    date: "2026.12.31",
+    summary: "에스프레소 마키아또는 에스프레소 위에 우유 거품을 한두 스푼 얹은 작은 음료이고, 라떼 마키아또는 우유에 에스프레소를 부어 만든 훨씬 부드러운 음료입니다. 이름은 같지만 우유 양이 열 배 가까이 차이 나기 때문에 주문할 때 헷갈리기 쉽습니다. 두 음료의 구성과 비율, 만드는 순서를 차분히 정리했습니다.",
+    link: "coffee-article-2026-12-31.html"
+  },
+  {
     id: 248, emoji: "🔥", category: "로스팅 & 원두 과학",
     categoryColor: { bg: "#fef3c7", text: "#92400e" },
     title: "감량률 뜻 — 생두가 볶으면 12~20% 가벼워지는 이유와 계산법",
