@@ -1,5 +1,13 @@
 export const knowledgeArticles = [
   {
+    id: 250, emoji: "☕", category: "추출 기법 심층 가이드",
+    categoryColor: { bg: "#dcfce7", text: "#166534" },
+    title: "카페오레 뜻 — 카페라떼와의 차이와 프랑스식 드립 1:1 구성",
+    date: "2027.01.01",
+    summary: "카페오레는 진하게 내린 드립 커피에 따뜻한 우유를 대략 같은 양으로 섞은 프랑스식 음료이고, 카페라떼는 에스프레소에 스팀 우유를 더한 이탈리아식 음료입니다. 이름이 비슷해 같은 메뉴로 알기 쉽지만 커피를 추출하는 방식과 우유의 질감이 다릅니다. 두 음료의 차이와 비율, 집에서 만드는 순서를 차분히 정리했습니다.",
+    link: "coffee-article-2027-01-01.html"
+  },
+  {
     id: 249, emoji: "🎨", category: "바리스타 스킬 & 라떼아트",
     categoryColor: { bg: "#fce7f3", text: "#9d174d" },
     title: "마키아또 뜻 — 라떼 마키아또와 헷갈릴 때, 거품 분량과 주문법",
